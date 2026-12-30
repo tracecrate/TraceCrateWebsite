@@ -1,0 +1,204 @@
+{
+  "seo": {
+    "hero": {
+      "badge": "SEO Service",
+      "headline_prefix": "Lead the search game with professional",
+      "highlighted_text": "SEO services",
+      "subheadline": "Are you struggling to establish a strong market presence for your business? Are you searching for the best SEO agency to boost your online presence? No need to worry, TraceCrate is here to provide everything for your digital marketing needs."
+    },
+    "sub_services": [
+      {
+        "title": "On-Page SEO",
+        "description": "Content without optimisation cannot perform well. On-page SEO helps to improve website content to ensure relevance in the eyes of search engines.",
+        "checklist": [
+          "Improves Search Engine Rankings",
+          "Enhances User Experience",
+          "Increases Organic Traffic",
+          "Boosts Conversion Rates"
+        ],
+        "sort_order": 1,
+        "image_url": ""
+      },
+      {
+        "title": "Off-page SEO",
+        "description": "It is all about developing the credibility of your website and helping it rank better in the SERP.",
+        "checklist": [
+          "Builds Website Authority",
+          "Improves Search Engine Rankings",
+          "Drives More Referral Traffic",
+          "Enhances Brand Awareness and Trust"
+        ],
+        "sort_order": 2,
+        "image_url": ""
+      },
+      {
+        "title": "Technical SEO",
+        "description": "It focuses on improving the structure of websites to help search engines crawl, index, and rank them properly.",
+        "checklist": [
+          "Improves Website Speed",
+          "Enhances Crawlability and Indexing",
+          "Provides a Better User Experience",
+          "Boosts Search Rankings and Performance"
+        ],
+        "sort_order": 3,
+        "image_url": ""
+      }
+    ],
+    "process": [
+      [
+        "Connecting with your ideal customers",
+        "Our professional service helps you reach the right customers looking for similar products and services by optimising the website and content."
+      ],
+      [
+        "Positioning you ahead of competitors",
+        "In this competitive online market, attracting new customers is not easy, but we are here to assist you."
+      ],
+      [
+        "Creating your strong online identity",
+        "Effective search engine optimisation has the power to position your brand as a reliable source of authority within the industry."
+      ],
+      [
+        "Maximizing your revenue",
+        "Improved visibility and increased traffic of websites indicate a high chance of converting visitors into paying customers."
+      ]
+    ],
+    "process_title": "How SEO add value to your business",
+    "cta": "Start your growth journey with us.",
+    "detail": {
+      "hero": {
+        "badge": "SEO Service",
+        "headline_prefix": "Lead the search game with professional",
+        "highlighted_text": "SEO services",
+        "subheadline": "Are you struggling to establish a strong market presence for your business? Are you searching for the best SEO agency to boost your online presence? No need to worry, TraceCrate is here to provide everything for your digital marketing needs."
+      },
+      "value_proposition": {
+        "eyebrow": "Our Process",
+        "heading": "How SEO add value to your business",
+        "subheading": "TraceCrate helps your brand grow online through the following ways:",
+        "steps": [
+          {
+            "step_number": 1,
+            "title": "Connecting with your ideal customers",
+            "description": "Our professional service helps you reach the right customers looking for similar products and services by optimising the website and content."
+          },
+          {
+            "step_number": 2,
+            "title": "Positioning you ahead of competitors",
+            "description": "In this competitive online market, attracting new customers is not easy, but we are here to assist you."
+          },
+          {
+            "step_number": 3,
+            "title": "Creating your strong online identity",
+            "description": "Effective search engine optimisation has the power to position your brand as a reliable source of authority within the industry."
+          },
+          {
+            "step_number": 4,
+            "title": "Maximizing your revenue",
+            "description": "Improved visibility and increased traffic of websites indicate a high chance of converting visitors into paying customers."
+          }
+        ]
+      }
+    }
+  },
+  "web-development": {
+    "hero": {
+      "badge": "Website design and development",
+      "headline_prefix": "Strengthen your online presence with a",
+      "highlighted_text": "Smart Website",
+      "subheadline": "The virtual world is evolving rapidly, and people are becoming dependent on the internet. They are using digital platforms to communicate, collect information, and make decisions with just a click. Businesses also need platforms like websites to reach the target customers and drive sales."
+    },
+    "sub_services": [
+      {
+        "title": "Fast and responsive site",
+        "description": "The web specialists build blazing-fast sites that capture the attention of visitors quickly. The user-centric and responsive design promotes an easy and enjoyable user experience on all devices.",
+        "checklist": [
+          "Lightning-Fast Performance",
+          "User-Centric Design",
+          "Fully Responsive Across Devices",
+          "Higher Visitor Engagement"
+        ],
+        "sort_order": 1,
+        "image_url": ""
+      },
+      {
+        "title": "SEO- and user-friendly site",
+        "description": "We strategically implement the best SEO practices to boost visibility in the SERP. User-friendly and conversion-based features help turn visitors into leads, subscribers, or customers.",
+        "checklist": [
+          "Advanced SEO Optimization",
+          "Higher SERP Performance",
+          "User-Friendly Experience",
+          "Conversion-Focused Design"
+        ],
+        "sort_order": 2,
+        "image_url": ""
+      },
+      {
+        "title": "Ld+json",
+        "description": "A leading web design and development agency in Kolkata offering responsive, fast-loading and high-converting sites. Expert service allows your brand to reach potential customers and drives next-level growth.",
+        "checklist": [
+          "Leading Web Design & Development Agency",
+          "Responsive & Fast-Loading Websites",
+          "High-Converting Digital Experiences",
+          "Drive Business Growth"
+        ],
+        "sort_order": 3,
+        "image_url": ""
+      }
+    ],
+    "process": [
+      [
+        "24/7 digital storefront",
+        "A professional website never sleeps and keeps your products and services accessible even outside of boundaries and business hours."
+      ],
+      [
+        "Increasing visibility",
+        "Well-crafted and developed websites are optimised for search engines and AI engines to increase visibility and attract ready-to-buy customers."
+      ],
+      [
+        "Building trust and identity",
+        "A visually compelling site helps companies make a great first impression with a clean layout, prompt loading time, and secure features."
+      ],
+      [
+        "UI & UX design",
+        "Our experienced and creative designers craft user-friendly and visually stunning sites that provide a seamless user experience."
+      ]
+    ],
+    "process_title": "How we add value to your business",
+    "cta": "Create Your Digital Masterpiece",
+    "detail": {
+      "hero": {
+        "badge": "Website design and development",
+        "headline_prefix": "Strengthen your online presence with a",
+        "highlighted_text": "Smart Website",
+        "subheadline": "The virtual world is evolving rapidly, and people are becoming dependent on the internet. They are using digital platforms to communicate, collect information, and make decisions with just a click. Businesses also need platforms like websites to reach the target customers and drive sales."
+      },
+      "value_proposition": {
+        "eyebrow": "Our Process",
+        "heading": "How we add value to your business",
+        "subheading": "TraceCrate helps your brand grow online through the following ways:",
+        "steps": [
+          {
+            "step_number": 1,
+            "title": "24/7 digital storefront",
+            "description": "A professional website never sleeps and keeps your products and services accessible even outside of boundaries and business hours."
+          },
+          {
+            "step_number": 2,
+            "title": "Increasing visibility",
+            "description": "Well-crafted and developed websites are optimised for search engines and AI engines to increase visibility and attract ready-to-buy customers."
+          },
+          {
+            "step_number": 3,
+            "title": "Building trust and identity",
+            "description": "A visually compelling site helps companies make a great first impression with a clean layout, prompt loading time, and secure features."
+          },
+          {
+            "step_number": 4,
+            "title": "UI & UX design",
+            "description": "Our experienced and creative designers craft user-friendly and visually stunning sites that provide a seamless user experience."
+          }
+        ]
+      }
+    }
+  }
+}

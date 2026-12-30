@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 526">
+<circle id="Ellipse 33" cx="20" cy="20" r="20" fill="#007EBB"/>
+<g id="selfhst:linkedin" clip-path="url(#clip0_0_47)">
+<path id="Vector" d="M11.4449 31H28.5551C29.9043 31 31 29.9043 31 28.5551V11.4449C31 10.0957 29.9043 9 28.5551 9H11.4449C10.0957 9 9 10.0957 9 11.4449V28.5551C9 29.9043 10.0957 31 11.4449 31Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+<path id="Vector_2" d="M27.9449 27.9449H24.6793V22.3848C24.6793 20.8594 24.0992 20.0086 22.8918 20.0086C21.5812 20.0086 20.8937 20.8938 20.8937 22.3848V27.9449H17.7484V17.3531H20.8937V18.7797C20.8937 18.7797 21.8391 17.0309 24.0863 17.0309C26.3336 17.0309 27.9406 18.4016 27.9406 21.2418V27.9449H27.9449ZM13.9973 15.9652C12.9273 15.9652 12.0551 15.0887 12.0551 14.0102C12.0551 12.9316 12.923 12.0551 13.9973 12.0551C15.0715 12.0551 15.9352 12.9316 15.9352 14.0102C15.9352 15.0887 15.0672 15.9652 13.9973 15.9652ZM12.373 27.9449H15.6559V17.3531H12.373V27.9449Z" fill-rule="evenodd" clip-rule="evenodd" fill="#007EBB"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_47">
+<rect width="22" height="22" fill="white" transform="translate(9 9)"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,375 @@
+.story-shell {
+    container-type: inline-size;
+    max-width: 1440px;
+    margin: auto;
+    background: #f5f5f5;
+}
+.story-frame {
+    position: relative;
+    margin: auto;
+    width: 90.55%;
+    border-inline: 1px solid #ddd;
+    padding: 12.57cqw 3.23cqw 5.1cqw;
+    overflow-wrap: anywhere;
+}
+.story-header {
+    position: relative;
+    padding-inline: 0.6cqw;
+}
+.story-header nav,
+.story-date,
+.story-share div {
+    display: flex;
+    align-items: center;
+}
+.story-header nav {
+    gap: 1.2cqw;
+    font-weight: 600;
+    font-size: max(14px, 1.39cqw);
+}
+.story-header nav a:hover {
+    text-decoration: underline;
+}
+.story-arrow {
+    display: grid;
+    place-items: center;
+    background: #0eb6b6;
+    color: white;
+    border-radius: 50%;
+    width: max(32px, 2.43cqw);
+    aspect-ratio: 1;
+    font: 500 max(20px, 2cqw)/1 Arial;
+}
+.story-arrow:first-of-type,
+.story-header nav span + a + a {
+    margin-left: auto;
+}
+.story-arrow:last-child {
+    background: #84d6d5;
+    margin-left: -0.5cqw;
+}
+.story-header .story-arrow:hover {
+    background: #087371;
+    text-decoration: none;
+}
+.story-triangle {
+    position: absolute;
+    top: -5.3cqw;
+    left: 1cqw;
+    font: 2.5cqw Arial;
+    transform: rotate(-9deg);
+}
+.story-header:before,
+.story-header:after {
+    content: "";
+    position: absolute;
+    border: 2px solid black;
+    pointer-events: none;
+    top: 10.5cqw;
+    right: 10.8cqw;
+    width: 2cqw;
+    height: 2cqw;
+    border-radius: 0.65cqw;
+}
+.story-header:after {
+    right: 54%;
+    top: 21cqw;
+    border-radius: 50%;
+    border-width: 1px;
+}
+.story-header h1 {
+    position: relative;
+    margin: 2.52cqw 0 0 1.55cqw;
+    max-width: 70cqw;
+    font-size: 5cqw;
+    font-weight: 600;
+    line-height: 1.25;
+    text-wrap: wrap;
+}
+.story-header mark {
+    display: inline-block;
+    background: #d8eeee;
+    border-radius: 2.6cqw;
+    padding: 0 1.25cqw;
+    line-height: 1.18;
+    max-width: 100%;
+    vertical-align: middle;
+    font-size: 0.9em;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+.story-header mark span {
+    color: transparent;
+    background: linear-gradient(90deg, #18bcbc, #117d7b);
+    background-clip: text;
+}
+.story-header p {
+    margin: 1em 2cqw;
+    font-size: max(16px, 1.7cqw);
+}
+.story-date {
+    gap: 2.8cqw;
+    margin: 2.25cqw 0 3cqw 2cqw;
+    font-size: max(13px, 1.67cqw);
+    color: #474747;
+    font-weight: 500;
+    flex-wrap: wrap;
+}
+.story-date span:before {
+    content: "";
+    display: inline-block;
+    width: 0.45em;
+    aspect-ratio: 1;
+    background: black;
+    border-radius: 50%;
+    margin-right: 0.5em;
+    vertical-align: middle;
+}
+.story-panel {
+    position: relative;
+    background: white;
+    border-radius: 2.22cqw;
+    padding: 5cqw 5.35cqw 6.45cqw;
+}
+.story-panel:before {
+    content: "";
+    position: absolute;
+    left: -2.8cqw;
+    top: -2.2cqw;
+    width: 3px;
+    height: 2.8cqw;
+    background: black;
+    transform: rotate(-30deg);
+}
+.story-hero,
+.story-copy {
+    width: 59.03cqw;
+}
+.story-hero img {
+    width: 100%;
+    aspect-ratio: 1.7;
+    object-fit: cover;
+    border-radius: 2.22cqw;
+}
+.story-panel figcaption {
+    font-size: 14px;
+    color: #666;
+    margin-top: 12px;
+}
+.story-hero + .story-copy {
+    margin-top: 5.55cqw;
+}
+.story-copy {
+    font-size: max(16px, 1.667cqw);
+    line-height: 1.5;
+    font-weight: 500;
+    white-space: pre-line;
+}
+.story-copy > * + * {
+    margin-top: 1.5em;
+}
+.story-copy h2,
+.story-related h2 {
+    font-size: 3.33cqw;
+    line-height: 1.25;
+    font-weight: 500;
+}
+.story-copy h3 {
+    font-size: 1.4em;
+    line-height: 1.25;
+}
+.story-copy p strong {
+    color: #0bb5b4;
+    font-weight: 700;
+}
+.story-copy blockquote {
+    padding: 3.4cqw 4.16cqw;
+    background: #e9f1f1;
+    font:
+        italic 500 max(15px, 1.39cqw)/1.625 "Roboto Mono Variable",
+        monospace;
+    border-radius: 2.22cqw;
+    margin-top: 4.16cqw;
+    color: #111;
+}
+.story-copy blockquote + *,
+.story-copy * + h2 {
+    margin-top: 5.55cqw;
+}
+.story-share {
+    width: 65.56cqw;
+    margin-top: 3cqw;
+}
+.story-share .story-share-label {
+    font-size: max(18px, 1.95cqw);
+    font-weight: 600;
+    padding-bottom: 1.04cqw;
+    border-bottom: 1px solid #999;
+}
+.story-share div {
+    margin-top: 0.83cqw;
+    gap: max(10px, 0.69cqw);
+}
+.story-share a {
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    width: max(36px, 2.78cqw);
+    aspect-ratio: 1;
+}
+.story-share svg {
+    width: 72%;
+}
+.story-related {
+    margin: 5.55cqw auto 0;
+    max-width: 70.83cqw;
+}
+.story-related h2 {
+    text-align: center;
+    font-weight: 600;
+}
+.story-related > div {
+    padding: 1.4cqw 0 0;
+    gap: 1.39cqw;
+}
+.story-related a {
+    padding: 0.69cqw;
+    border-color: #bbb;
+    gap: 0.75cqw;
+}
+.story-related a > div:first-child.relative {
+    aspect-ratio: 1.425;
+}
+.story-related a > div:last-child {
+    padding: 0;
+    gap: 0.7cqw;
+}
+.story-related a h3 {
+    font-size: max(15px, 1.18cqw);
+    font-weight: 600;
+}
+.story-related a p {
+    font-size: max(13px, 0.972cqw);
+    line-height: 1.5;
+}
+.story-related a > div:last-child > span:last-child {
+    margin-top: auto;
+    font-size: 14px;
+}
+.story-related a > div:last-child > span:last-child > span:last-child {
+    color: white;
+    background: #10b4b4;
+}
+body:has(.story-shell) .tc-footer {
+    border-top: 12px solid #b5b5b5;
+}
+@container (max-width:1050px) {
+    .story-frame {
+        padding-top: 135px;
+    }
+    .story-triangle {
+        display: none;
+    }
+    .story-hero,
+    .story-copy,
+    .story-share,
+    .story-related {
+        width: 100%;
+        max-width: none;
+    }
+    .story-header h1 {
+        font-size: 5.5cqw;
+        max-width: 75cqw;
+    }
+    .story-header:before,
+    .story-header:after {
+        display: none;
+    }
+    .story-related a {
+        padding: 10px;
+        gap: 12px;
+    }
+    .story-related a > div:last-child {
+        gap: 12px;
+    }
+    .story-related > div {
+        gap: 18px;
+        padding-top: 24px;
+    }
+}
+@container (max-width:700px) {
+    .story-frame {
+        width: 94%;
+        padding: 105px 3% 46px;
+    }
+    .story-header nav {
+        gap: 10px;
+        font-size: 13px;
+    }
+    .story-header h1 {
+        margin: 22px 0 0;
+        max-width: 100%;
+        font-size: 7.2cqw;
+    }
+    .story-date {
+        margin: 18px 0 24px;
+        gap: 16px;
+    }
+    .story-panel {
+        border-radius: 16px;
+        padding: 18px 16px 28px;
+    }
+    .story-panel:before {
+        display: none;
+    }
+    .story-copy h2,
+    .story-related h2 {
+        font-size: 24px;
+    }
+    .story-copy {
+        line-height: 1.65;
+    }
+    .story-copy blockquote {
+        padding: 20px;
+        margin-block: 24px;
+        border-radius: 16px;
+    }
+    .story-share {
+        margin-top: 32px;
+    }
+    .story-share div {
+        margin-top: 14px;
+    }
+    .story-related {
+        margin-top: 40px;
+    }
+    .story-related > div {
+        grid-template-columns: 1fr;
+    }
+    .story-related a {
+        max-width: 420px;
+        width: 100%;
+        margin: auto;
+    }
+}
+@container (min-width:1051px) {
+    .story-copy p {
+        max-width: 56.5cqw;
+    }
+    .story-header h1 {
+        letter-spacing: -0.013em;
+    }
+    .story-related a {
+        min-height: 29.55cqw;
+    }
+    .story-related a > div:last-child > span:last-child {
+        padding: 0.4cqw 0 0.5cqw;
+    }
+    .story-related a > div:last-child > span:last-child > span:first-child {
+        font-size: 1.05cqw;
+        padding: 0.5cqw 1.35cqw;
+    }
+    .story-header:after {
+        top: 21.1cqw;
+    }
+}

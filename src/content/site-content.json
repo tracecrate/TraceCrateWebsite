@@ -1,0 +1,1313 @@
+{
+  "images": {
+    "/tc/logo.png": {
+      "key": "/tc/logo.png",
+      "page": "Global",
+      "label": "TraceCrate logo",
+      "url": "/tc/logo.webp",
+      "alt": "TraceCrate",
+      "title": "TraceCrate logo",
+      "decorative": false
+    },
+    "/tc/d0.png": {
+      "key": "/tc/d0.png",
+      "page": "Home",
+      "label": "Recognition",
+      "url": "/tc/d0.webp",
+      "alt": "",
+      "title": "Recognition",
+      "decorative": true
+    },
+    "/tc/d1.png": {
+      "key": "/tc/d1.png",
+      "page": "Home",
+      "label": "Target audiences",
+      "url": "/tc/d1.webp",
+      "alt": "",
+      "title": "Target audiences",
+      "decorative": true
+    },
+    "/tc/d2.png": {
+      "key": "/tc/d2.png",
+      "page": "Home",
+      "label": "Website",
+      "url": "/tc/d2.webp",
+      "alt": "",
+      "title": "Website",
+      "decorative": true
+    },
+    "/tc/d3.png": {
+      "key": "/tc/d3.png",
+      "page": "Home",
+      "label": "Marketing performance",
+      "url": "/tc/d3.webp",
+      "alt": "",
+      "title": "Marketing performance",
+      "decorative": true
+    },
+    "/tc/d4.png": {
+      "key": "/tc/d4.png",
+      "page": "Home",
+      "label": "Strategy",
+      "url": "/tc/d4.webp",
+      "alt": "",
+      "title": "Strategy",
+      "decorative": true
+    },
+    "/tc/d5.png": {
+      "key": "/tc/d5.png",
+      "page": "Home",
+      "label": "Expert team",
+      "url": "/tc/d5.webp",
+      "alt": "",
+      "title": "Expert team",
+      "decorative": true
+    },
+    "/tc/s0.png": {
+      "key": "/tc/s0.png",
+      "page": "Home",
+      "label": "SEO",
+      "url": "/tc/s0.webp",
+      "alt": "",
+      "title": "SEO",
+      "decorative": true
+    },
+    "/tc/s1.png": {
+      "key": "/tc/s1.png",
+      "page": "Home",
+      "label": "Social media",
+      "url": "/tc/s1.webp",
+      "alt": "",
+      "title": "Social media",
+      "decorative": true
+    },
+    "/tc/s2.png": {
+      "key": "/tc/s2.png",
+      "page": "Home",
+      "label": "Content",
+      "url": "/tc/s2.webp",
+      "alt": "",
+      "title": "Content",
+      "decorative": true
+    },
+    "/tc/s3.png": {
+      "key": "/tc/s3.png",
+      "page": "Home",
+      "label": "Website",
+      "url": "/tc/s3.webp",
+      "alt": "",
+      "title": "Website",
+      "decorative": true
+    },
+    "/tc/s4.png": {
+      "key": "/tc/s4.png",
+      "page": "Home",
+      "label": "Listing",
+      "url": "/tc/s4.webp",
+      "alt": "",
+      "title": "Listing",
+      "decorative": true
+    },
+    "/tc/s5.png": {
+      "key": "/tc/s5.png",
+      "page": "Home",
+      "label": "Design",
+      "url": "/tc/s5.webp",
+      "alt": "",
+      "title": "Design",
+      "decorative": true
+    },
+    "/tc/strategy.png": {
+      "key": "/tc/strategy.png",
+      "page": "Home",
+      "label": "Strategy",
+      "url": "/tc/strategy.webp",
+      "alt": "",
+      "title": "Strategy",
+      "decorative": true
+    },
+    "/tc/execute.png": {
+      "key": "/tc/execute.png",
+      "page": "Home",
+      "label": "Execute",
+      "url": "/tc/execute.webp",
+      "alt": "",
+      "title": "Execute",
+      "decorative": true
+    },
+    "/tc/analyse.png": {
+      "key": "/tc/analyse.png",
+      "page": "Home",
+      "label": "Analyse",
+      "url": "/tc/analyse.webp",
+      "alt": "",
+      "title": "Analyse",
+      "decorative": true
+    },
+    "/tc/optimise.png": {
+      "key": "/tc/optimise.png",
+      "page": "Home",
+      "label": "Optimise",
+      "url": "/tc/optimise.webp",
+      "alt": "",
+      "title": "Optimise",
+      "decorative": true
+    },
+    "/tc/door.png": {
+      "key": "/tc/door.png",
+      "page": "Home",
+      "label": "Don’t choose us background",
+      "url": "/tc/door.webp",
+      "alt": "A person standing in an illuminated doorway",
+      "title": "Don’t choose us background",
+      "decorative": false
+    },
+    "/tc/shield.png": {
+      "key": "/tc/shield.png",
+      "page": "Home",
+      "label": "Privacy shield",
+      "url": "/tc/shield.webp",
+      "alt": "",
+      "title": "Privacy shield",
+      "decorative": true
+    },
+    "/tc/client-0.png": {
+      "key": "/tc/client-0.png",
+      "page": "Home",
+      "label": "Partner logo slot 1 (Apple)",
+      "url": "/tc/client-0.webp",
+      "alt": "",
+      "title": "Partner logo slot 1 (Apple)",
+      "decorative": true
+    },
+    "/tc/client-1.png": {
+      "key": "/tc/client-1.png",
+      "page": "Home",
+      "label": "Partner logo slot 2 (Figma)",
+      "url": "/tc/client-1.webp",
+      "alt": "",
+      "title": "Partner logo slot 2 (Figma)",
+      "decorative": true
+    },
+    "/tc/client-2.png": {
+      "key": "/tc/client-2.png",
+      "page": "Home",
+      "label": "Partner logo slot 3 (Tencent)",
+      "url": "/tc/client-2.webp",
+      "alt": "",
+      "title": "Partner logo slot 3 (Tencent)",
+      "decorative": true
+    },
+    "/tc/client-3.png": {
+      "key": "/tc/client-3.png",
+      "page": "Home",
+      "label": "Partner logo slot 4 (Netflix)",
+      "url": "/tc/client-3.webp",
+      "alt": "",
+      "title": "Partner logo slot 4 (Netflix)",
+      "decorative": true
+    },
+    "/tc/client-4.png": {
+      "key": "/tc/client-4.png",
+      "page": "Home",
+      "label": "Partner logo slot 5 (Twitter)",
+      "url": "/tc/client-4.webp",
+      "alt": "",
+      "title": "Partner logo slot 5 (Twitter)",
+      "decorative": true
+    },
+    "/tc/client-5.png": {
+      "key": "/tc/client-5.png",
+      "page": "Home",
+      "label": "Partner logo slot 6 (Meta)",
+      "url": "/tc/client-5.webp",
+      "alt": "",
+      "title": "Partner logo slot 6 (Meta)",
+      "decorative": true
+    },
+    "/tc/client-6.png": {
+      "key": "/tc/client-6.png",
+      "page": "Home",
+      "label": "Partner logo slot 7 (TikTok)",
+      "url": "/tc/client-6.webp",
+      "alt": "",
+      "title": "Partner logo slot 7 (TikTok)",
+      "decorative": true
+    },
+    "/tc/client-7.png": {
+      "key": "/tc/client-7.png",
+      "page": "Home",
+      "label": "Partner logo slot 8 (Intel)",
+      "url": "/tc/client-7.webp",
+      "alt": "",
+      "title": "Partner logo slot 8 (Intel)",
+      "decorative": true
+    },
+    "/tc/client-8.png": {
+      "key": "/tc/client-8.png",
+      "page": "Home",
+      "label": "Partner logo slot 9 (GitHub)",
+      "url": "/tc/client-8.webp",
+      "alt": "",
+      "title": "Partner logo slot 9 (GitHub)",
+      "decorative": true
+    },
+    "/tc/our-goal.png": {
+      "key": "/tc/our-goal.png",
+      "page": "About",
+      "label": "Our goal",
+      "url": "/tc/our-goal.webp",
+      "alt": "TraceCrate marketing strategy illustration",
+      "title": "Our goal",
+      "decorative": false
+    },
+    "/tc/profile.png": {
+      "key": "/tc/profile.png",
+      "page": "About",
+      "label": "Team image placeholder",
+      "url": "/tc/profile.webp",
+      "alt": "",
+      "title": "Team image placeholder",
+      "decorative": true
+    },
+    "/tc/story-1.png": {
+      "key": "/tc/story-1.png",
+      "page": "About",
+      "label": "Our story image 1",
+      "url": "/tc/strategy.webp",
+      "alt": "",
+      "title": "",
+      "decorative": true
+    },
+    "/tc/story-2.png": {
+      "key": "/tc/story-2.png",
+      "page": "About",
+      "label": "Our story image 2",
+      "url": "/tc/analyse.webp",
+      "alt": "",
+      "title": "",
+      "decorative": true
+    },
+    "/tc/story-3.png": {
+      "key": "/tc/story-3.png",
+      "page": "About",
+      "label": "Our story image 3",
+      "url": "/tc/execute.webp",
+      "alt": "",
+      "title": "",
+      "decorative": true
+    },
+    "/tc/story-4.png": {
+      "key": "/tc/story-4.png",
+      "page": "About",
+      "label": "Our story image 4",
+      "url": "/tc/optimise.webp",
+      "alt": "",
+      "title": "",
+      "decorative": true
+    },
+    "/tc/contact-support.png": {
+      "key": "/tc/contact-support.png",
+      "page": "Contact",
+      "label": "Contact support avatar",
+      "url": "/tc/contact-support.webp",
+      "alt": "",
+      "title": "Contact support avatar",
+      "decorative": true
+    },
+    "/tc/services/search.png": {
+      "key": "/tc/services/search.png",
+      "page": "Services",
+      "label": "SEO hero",
+      "url": "/tc/services/search.webp",
+      "alt": "Search engine optimisation service illustration",
+      "title": "SEO hero",
+      "decorative": false
+    },
+    "/tc/services/development.png": {
+      "key": "/tc/services/development.png",
+      "page": "Services",
+      "label": "Web development hero",
+      "url": "/tc/services/development.webp",
+      "alt": "Website development service illustration",
+      "title": "Web development hero",
+      "decorative": false
+    },
+    "/tc/services/marketing.png": {
+      "key": "/tc/services/marketing.png",
+      "page": "Services",
+      "label": "Marketing illustration",
+      "url": "/tc/services/marketing.webp",
+      "alt": "Marketing strategy illustration",
+      "title": "Marketing illustration",
+      "decorative": false
+    },
+    "/tc/services/results.png": {
+      "key": "/tc/services/results.png",
+      "page": "Services",
+      "label": "Results illustration",
+      "url": "/tc/services/results.webp",
+      "alt": "Customer success illustration",
+      "title": "Results illustration",
+      "decorative": false
+    },
+    "/tc/services/hero.png": {
+      "key": "/tc/services/hero.png",
+      "page": "Services",
+      "label": "Services overview hero placeholder",
+      "url": "/tc/services/marketing.webp",
+      "alt": "",
+      "title": "",
+      "decorative": true
+    },
+    "/tc/blog/placeholder.png": {
+      "key": "/tc/blog/placeholder.png",
+      "page": "Blog",
+      "label": "Blog placeholder",
+      "url": "/tc/services/search.webp",
+      "alt": "",
+      "title": "",
+      "decorative": true
+    },
+    "/tc/services/seo-hero.png": {
+      "key": "/tc/services/seo-hero.png",
+      "page": "Services",
+      "label": "SEO desktop hero",
+      "url": "/tc/services/seo-hero.webp",
+      "alt": "SEO illustration",
+      "title": "SEO desktop hero",
+      "decorative": false
+    },
+    "/tc/services/seo-hero-mobile.png": {
+      "key": "/tc/services/seo-hero-mobile.png",
+      "page": "Services",
+      "label": "SEO mobile hero",
+      "url": "/tc/services/seo-hero-mobile.webp",
+      "alt": "SEO illustration",
+      "title": "SEO mobile hero",
+      "decorative": false
+    },
+    "/tc/services/on-page.png": {
+      "key": "/tc/services/on-page.png",
+      "page": "Services",
+      "label": "On-page SEO",
+      "url": "/tc/services/on-page.webp",
+      "alt": "SEO tools and search optimisation",
+      "title": "On-page SEO",
+      "decorative": false
+    },
+    "/tc/services/responsive.png": {
+      "key": "/tc/services/responsive.png",
+      "page": "Services",
+      "label": "Fast and responsive website",
+      "url": "/tc/services/responsive.webp",
+      "alt": "Responsive website design visual",
+      "title": "Fast and responsive website",
+      "decorative": false
+    },
+    "/tc/services/off-page.png": {
+      "key": "/tc/services/off-page.png",
+      "page": "Services",
+      "label": "Off Page placeholder",
+      "url": "/tc/services/marketing.webp",
+      "alt": "",
+      "title": "",
+      "decorative": true
+    },
+    "/tc/services/technical.png": {
+      "key": "/tc/services/technical.png",
+      "page": "Services",
+      "label": "Technical placeholder",
+      "url": "/tc/services/results.webp",
+      "alt": "",
+      "title": "",
+      "decorative": true
+    },
+    "/tc/services/seo-friendly.png": {
+      "key": "/tc/services/seo-friendly.png",
+      "page": "Services",
+      "label": "Seo Friendly placeholder",
+      "url": "/tc/services/search.webp",
+      "alt": "",
+      "title": "",
+      "decorative": true
+    },
+    "/tc/services/structured-data.png": {
+      "key": "/tc/services/structured-data.png",
+      "page": "Services",
+      "label": "Structured Data placeholder",
+      "url": "/tc/services/development.webp",
+      "alt": "",
+      "title": "",
+      "decorative": true
+    },
+    "/tc/services/web-hero.png": {
+      "key": "/tc/services/web-hero.png",
+      "page": "Services",
+      "label": "Web Hero placeholder",
+      "url": "/tc/services/responsive.webp",
+      "alt": "",
+      "title": "",
+      "decorative": true
+    },
+    "/tc/profile-first.png": {
+      "key": "/tc/profile-first.png",
+      "page": "About",
+      "label": "First team portrait placeholder",
+      "url": "/tc/profile-first.webp",
+      "alt": "",
+      "title": "Team profile illustration",
+      "decorative": true
+    }
+  },
+  "pages": {
+    "/": {
+      "label": "Home",
+      "title": "TraceCrate | Digital Marketing Agency in Kolkata",
+      "description": "TraceCrate is a Kolkata digital marketing agency for SEO, social media, content marketing and website development.",
+      "og_image_url": ""
+    },
+    "/about": {
+      "label": "About",
+      "title": "About Us | TraceCrate",
+      "description": "Meet TraceCrate, a digital marketing agency in Kolkata focused on brand growth.",
+      "og_image_url": ""
+    },
+    "/services": {
+      "label": "Services",
+      "title": "Services | TraceCrate",
+      "description": "SEO, content marketing and digital growth services from TraceCrate, Kolkata.",
+      "og_image_url": ""
+    },
+    "/blog": {
+      "label": "Blog",
+      "title": "Blog | TraceCrate",
+      "description": "Digital marketing and SEO trends and strategies from TraceCrate.",
+      "og_image_url": ""
+    },
+    "/contact": {
+      "label": "Contact",
+      "title": "Contact TraceCrate | Digital Marketing Agency",
+      "description": "Contact TraceCrate for your digital marketing and web development needs.",
+      "og_image_url": ""
+    },
+    "/case-studies": {
+      "label": "Case studies",
+      "title": "Case Studies | TraceCrate",
+      "description": "Discover the approach behind TraceCrate digital marketing projects.",
+      "og_image_url": ""
+    },
+    "/career": {
+      "label": "Career",
+      "title": "Careers | TraceCrate",
+      "description": "Explore career opportunities with TraceCrate.",
+      "og_image_url": ""
+    },
+    "/privacy-policy": {
+      "label": "Privacy",
+      "title": "Privacy Policy | TraceCrate",
+      "description": "Read the TraceCrate privacy policy.",
+      "og_image_url": ""
+    },
+    "/terms-of-service": {
+      "label": "Terms",
+      "title": "Terms of Service | TraceCrate",
+      "description": "Read the TraceCrate terms of service.",
+      "og_image_url": ""
+    }
+  },
+  "text": {
+    "about.AboutHero.p.1": {
+      "key": "about.AboutHero.p.1",
+      "page": "About",
+      "label": "AboutHero · p 1",
+      "value": "Our Story"
+    },
+    "about.AboutHero.h1.2": {
+      "key": "about.AboutHero.h1.2",
+      "page": "About",
+      "label": "AboutHero · h1 2",
+      "value": "The Digital Titan",
+      "heading": true
+    },
+    "about.AboutHero.h1.3": {
+      "key": "about.AboutHero.h1.3",
+      "page": "About",
+      "label": "AboutHero · h1 3",
+      "value": " That Drives",
+      "heading": true
+    },
+    "about.AboutHero.h1.4": {
+      "key": "about.AboutHero.h1.4",
+      "page": "About",
+      "label": "AboutHero · h1 4",
+      "value": "Your ",
+      "heading": true
+    },
+    "about.AboutHero.h1.5": {
+      "key": "about.AboutHero.h1.5",
+      "page": "About",
+      "label": "AboutHero · h1 5",
+      "value": " Forward",
+      "heading": true
+    },
+    "about.AboutHero.span.6": {
+      "key": "about.AboutHero.span.6",
+      "page": "About",
+      "label": "AboutHero · span 6",
+      "value": "Business",
+      "heading": true
+    },
+    "about.AboutHero.p.7": {
+      "key": "about.AboutHero.p.7",
+      "page": "About",
+      "label": "AboutHero · p 7",
+      "value": "Trace Crate is a dynamic digital marketing agency, dedicated to providing top-tier service"
+    },
+    "about.AboutHero.p.8": {
+      "key": "about.AboutHero.p.8",
+      "page": "About",
+      "label": "AboutHero · p 8",
+      "value": " for the growth of your brand in today’s growing digital world."
+    },
+    "about.OurGoal.h2.1": {
+      "key": "about.OurGoal.h2.1",
+      "page": "About",
+      "label": "OurGoal · h2 1",
+      "value": "Our Goal",
+      "heading": true
+    },
+    "about.OurGoal.p.2": {
+      "key": "about.OurGoal.p.2",
+      "page": "About",
+      "label": "OurGoal · p 2",
+      "value": "Our goal is not only to establish an online presence but also to drive the growth of your business through increased visibility, leads, and sales. We creatively help your products to reach the right audiences by focusing on:"
+    },
+    "about.OurStory.p.1": {
+      "key": "about.OurStory.p.1",
+      "page": "About",
+      "label": "OurStory · p 1",
+      "value": "Tracecrate"
+    },
+    "about.OurStory.h2.2": {
+      "key": "about.OurStory.h2.2",
+      "page": "About",
+      "label": "OurStory · h2 2",
+      "value": "Our Story",
+      "heading": true
+    },
+    "about.OurStory.p.3": {
+      "key": "about.OurStory.p.3",
+      "page": "About",
+      "label": "OurStory · p 3",
+      "value": ", Trace crate has great experience in transforming blank pages into creative and everlasting impressions for the minds of audiences. Our team loves to work with trends, data, demand, and viral content to propel your brand to a new level."
+    },
+    "about.OurStory.span.4": {
+      "key": "about.OurStory.span.4",
+      "page": "About",
+      "label": "OurStory · span 4",
+      "value": "leading digital marketing agency in Kolkata"
+    },
+    "blog.BlogHero.p.1": {
+      "key": "blog.BlogHero.p.1",
+      "page": "Blog",
+      "label": "BlogHero · p 1",
+      "value": "Our Blogs"
+    },
+    "blog.BlogHero.h1.2": {
+      "key": "blog.BlogHero.h1.2",
+      "page": "Blog",
+      "label": "BlogHero · h1 2",
+      "value": "Discover The Latest",
+      "heading": true
+    },
+    "blog.BlogHero.h1.3": {
+      "key": "blog.BlogHero.h1.3",
+      "page": "Blog",
+      "label": "BlogHero · h1 3",
+      "value": " Trends And",
+      "heading": true
+    },
+    "blog.BlogHero.h1.4": {
+      "key": "blog.BlogHero.h1.4",
+      "page": "Blog",
+      "label": "BlogHero · h1 4",
+      "value": " Strategies in",
+      "heading": true
+    },
+    "blog.BlogHero.h1.5": {
+      "key": "blog.BlogHero.h1.5",
+      "page": "Blog",
+      "label": "BlogHero · h1 5",
+      "value": "Marketing",
+      "heading": true
+    },
+    "blog.BlogHero.span.6": {
+      "key": "blog.BlogHero.span.6",
+      "page": "Blog",
+      "label": "BlogHero · span 6",
+      "value": "Digital",
+      "heading": true
+    },
+    "blog.BlogHero.p.7": {
+      "key": "blog.BlogHero.p.7",
+      "page": "Blog",
+      "label": "BlogHero · p 7",
+      "value": "Trace Crate is a dynamic digital marketing agency, dedicated to providing top-tier service"
+    },
+    "blog.BlogHero.p.8": {
+      "key": "blog.BlogHero.p.8",
+      "page": "Blog",
+      "label": "BlogHero · p 8",
+      "value": " for the growth of your brand in today’s growing digital world."
+    },
+    "home.AboutIntro.p.1": {
+      "key": "home.AboutIntro.p.1",
+      "page": "Home",
+      "label": "AboutIntro · p 1",
+      "value": "We won’t impress you with oversized claims, a polished gallery of past wins, or a list of prestigious clients."
+    },
+    "home.AboutIntro.p.2": {
+      "key": "home.AboutIntro.p.2",
+      "page": "Home",
+      "label": "AboutIntro · p 2",
+      "value": "Every agency has those exaggerated things."
+    },
+    "home.AboutIntro.p.3": {
+      "key": "home.AboutIntro.p.3",
+      "page": "Home",
+      "label": "AboutIntro · p 3",
+      "value": "That’s not what you are searching for."
+    },
+    "home.AboutIntro.p.4": {
+      "key": "home.AboutIntro.p.4",
+      "page": "Home",
+      "label": "AboutIntro · p 4",
+      "value": "Your brand doesn’t need random campaigns and recycled strategies provided by other agencies."
+    },
+    "home.AboutIntro.p.5": {
+      "key": "home.AboutIntro.p.5",
+      "page": "Home",
+      "label": "AboutIntro · p 5",
+      "value": "Your brand deserves :"
+    },
+    "home.Clientele.span.1": {
+      "key": "home.Clientele.span.1",
+      "page": "Home",
+      "label": "Clientele · span 1",
+      "value": "Our Partners"
+    },
+    "home.Clientele.h2.2": {
+      "key": "home.Clientele.h2.2",
+      "page": "Home",
+      "label": "Clientele · h2 2",
+      "value": "Clientele",
+      "heading": true
+    },
+    "home.Clientele.p.3": {
+      "key": "home.Clientele.p.3",
+      "page": "Home",
+      "label": "Clientele · p 3",
+      "value": "This isn’t the showcase of our big client names and logos. Building a presentation filled with famous brand names does not truly matter."
+    },
+    "home.Clientele.p.4": {
+      "key": "home.Clientele.p.4",
+      "page": "Home",
+      "label": "Clientele · p 4",
+      "value": "Clients should"
+    },
+    "home.Clientele.p.5": {
+      "key": "home.Clientele.p.5",
+      "page": "Home",
+      "label": "Clientele · p 5",
+      "value": " to display for attention. For us, they are our partners who"
+    },
+    "home.Clientele.p.6": {
+      "key": "home.Clientele.p.6",
+      "page": "Home",
+      "label": "Clientele · p 6",
+      "value": " us with their vision, growth and brand value."
+    },
+    "home.Clientele.span.7": {
+      "key": "home.Clientele.span.7",
+      "page": "Home",
+      "label": "Clientele · span 7",
+      "value": "not be treated as trophies"
+    },
+    "home.Clientele.span.8": {
+      "key": "home.Clientele.span.8",
+      "page": "Home",
+      "label": "Clientele · span 8",
+      "value": "trust"
+    },
+    "home.Clientele.p.9": {
+      "key": "home.Clientele.p.9",
+      "page": "Home",
+      "label": "Clientele · p 9",
+      "value": "We have positioned unknown names into"
+    },
+    "home.Clientele.p.10": {
+      "key": "home.Clientele.p.10",
+      "page": "Home",
+      "label": "Clientele · p 10",
+      "value": ", but we never use their logos for our advertisement."
+    },
+    "home.Clientele.span.11": {
+      "key": "home.Clientele.span.11",
+      "page": "Home",
+      "label": "Clientele · span 11",
+      "value": "recognisable brands"
+    },
+    "home.Clientele.p.12": {
+      "key": "home.Clientele.p.12",
+      "page": "Home",
+      "label": "Clientele · p 12",
+      "value": "We prioritise long-term partnerships built on"
+    },
+    "home.Clientele.p.13": {
+      "key": "home.Clientele.p.13",
+      "page": "Home",
+      "label": "Clientele · p 13",
+      "value": ", driven by committed effort, proven outcomes, and complete respect for privacy."
+    },
+    "home.Clientele.span.14": {
+      "key": "home.Clientele.span.14",
+      "page": "Home",
+      "label": "Clientele · span 14",
+      "value": "trust"
+    },
+    "home.Clientele.h3.15": {
+      "key": "home.Clientele.h3.15",
+      "page": "Home",
+      "label": "Clientele · h3 15",
+      "value": "Privacy is promise",
+      "heading": true
+    },
+    "home.Clientele.p.16": {
+      "key": "home.Clientele.p.16",
+      "page": "Home",
+      "label": "Clientele · p 16",
+      "value": "We respect our partners."
+    },
+    "home.Clientele.p.17": {
+      "key": "home.Clientele.p.17",
+      "page": "Home",
+      "label": "Clientele · p 17",
+      "value": "Their trust is our responsibility."
+    },
+    "home.Clientele.p.18": {
+      "key": "home.Clientele.p.18",
+      "page": "Home",
+      "label": "Clientele · p 18",
+      "value": "Outcome speaks louder, not clientele."
+    },
+    "home.DontChoose.span.1": {
+      "key": "home.DontChoose.span.1",
+      "page": "Home",
+      "label": "DontChoose · span 1",
+      "value": "Read Carefully"
+    },
+    "home.DontChoose.span.2": {
+      "key": "home.DontChoose.span.2",
+      "page": "Home",
+      "label": "DontChoose · span 2",
+      "value": "DON’T",
+      "heading": true
+    },
+    "home.DontChoose.span.3": {
+      "key": "home.DontChoose.span.3",
+      "page": "Home",
+      "label": "DontChoose · span 3",
+      "value": "CHOOSE U",
+      "heading": true
+    },
+    "home.DontChoose.p.4": {
+      "key": "home.DontChoose.p.4",
+      "page": "Home",
+      "label": "DontChoose · p 4",
+      "value": "Because we believe in building digital dominance through original ideas, effective brand positioning, compelling storytelling, and consistent execution, rather than simply doing"
+    },
+    "home.DontChoose.strong.5": {
+      "key": "home.DontChoose.strong.5",
+      "page": "Home",
+      "label": "DontChoose · strong 5",
+      "value": "Marketing."
+    },
+    "home.DontChoose.span.6": {
+      "key": "home.DontChoose.span.6",
+      "page": "Home",
+      "label": "DontChoose · span 6",
+      "value": "If You"
+    },
+    "home.DontChoose.p.7": {
+      "key": "home.DontChoose.p.7",
+      "page": "Home",
+      "label": "DontChoose · p 7",
+      "value": "Want copied designs, recycled strategies, and campaigns that disappear before they impact."
+    },
+    "home.DontChoose.p.8": {
+      "key": "home.DontChoose.p.8",
+      "page": "Home",
+      "label": "DontChoose · p 8",
+      "value": "If you are looking for random posts with zero purpose, meaningless data in reports or marketing that looks good but provides nothing."
+    },
+    "home.Hero.span.1": {
+      "key": "home.Hero.span.1",
+      "page": "Home",
+      "label": "Hero · span 1",
+      "value": "IMPOSSIBLE",
+      "heading": true
+    },
+    "home.Hero.p.2": {
+      "key": "home.Hero.p.2",
+      "page": "Home",
+      "label": "Hero · p 2",
+      "value": "We Build What People Remember"
+    },
+    "home.Hero.span.3": {
+      "key": "home.Hero.span.3",
+      "page": "Home",
+      "label": "Hero · span 3",
+      "value": "Make Your Brand ",
+      "heading": true
+    },
+    "home.Hero.span.4": {
+      "key": "home.Hero.span.4",
+      "page": "Home",
+      "label": "Hero · span 4",
+      "value": "To Ignore, Hard To Forget",
+      "heading": true
+    },
+    "home.Hero.span.5": {
+      "key": "home.Hero.span.5",
+      "page": "Home",
+      "label": "Hero · span 5",
+      "value": "Make your",
+      "heading": true
+    },
+    "home.Hero.span.6": {
+      "key": "home.Hero.span.6",
+      "page": "Home",
+      "label": "Hero · span 6",
+      "value": "brand",
+      "heading": true
+    },
+    "home.Hero.span.7": {
+      "key": "home.Hero.span.7",
+      "page": "Home",
+      "label": "Hero · span 7",
+      "value": "to ignore,",
+      "heading": true
+    },
+    "home.Hero.span.8": {
+      "key": "home.Hero.span.8",
+      "page": "Home",
+      "label": "Hero · span 8",
+      "value": "hard to forget",
+      "heading": true
+    },
+    "home.Hero.p.9": {
+      "key": "home.Hero.p.9",
+      "page": "Home",
+      "label": "Hero · p 9",
+      "value": "TraceCrate is a dynamic digital marketing agency dedicated to propelling businesses to the pinnacle of success in the digital realm."
+    },
+    "home.Hero.p.10": {
+      "key": "home.Hero.p.10",
+      "page": "Home",
+      "label": "Hero · p 10",
+      "value": "TraceCrate is a dynamic digital marketing agency dedicated to propelling businesses to the pinnacle of success in the digital realm."
+    },
+    "home.Hero.span.11": {
+      "key": "home.Hero.span.11",
+      "page": "Home",
+      "label": "Hero · span 11",
+      "value": "Contact Us"
+    },
+    "home.RightFit.h2.1": {
+      "key": "home.RightFit.h2.1",
+      "page": "Home",
+      "label": "RightFit · h2 1",
+      "value": "Are we the right fit?",
+      "heading": true
+    },
+    "home.RightFit.p.2": {
+      "key": "home.RightFit.p.2",
+      "page": "Home",
+      "label": "RightFit · p 2",
+      "value": "However, if you’re looking for a creative partner focused on strategy, positioning, and real business growth, you can schedule a"
+    },
+    "home.RightFit.p.3": {
+      "key": "home.RightFit.p.3",
+      "page": "Home",
+      "label": "RightFit · p 3",
+      "value": "audit with our experts to ensure your brand’s optimal growth."
+    },
+    "home.RightFit.span.4": {
+      "key": "home.RightFit.span.4",
+      "page": "Home",
+      "label": "RightFit · span 4",
+      "value": "complimentary digital marketing"
+    },
+    "home.ServiceTimeline.span.1": {
+      "key": "home.ServiceTimeline.span.1",
+      "page": "Home",
+      "label": "ServiceTimeline · span 1",
+      "value": "Services We Provide",
+      "heading": true
+    },
+    "home.ServiceTimeline.span.2": {
+      "key": "home.ServiceTimeline.span.2",
+      "page": "Home",
+      "label": "ServiceTimeline · span 2",
+      "value": "For Your",
+      "heading": true
+    },
+    "home.ServiceTimeline.span.3": {
+      "key": "home.ServiceTimeline.span.3",
+      "page": "Home",
+      "label": "ServiceTimeline · span 3",
+      "value": "Growth.",
+      "heading": true
+    },
+    "home.ServiceTimeline.p.4": {
+      "key": "home.ServiceTimeline.p.4",
+      "page": "Home",
+      "label": "ServiceTimeline · p 4",
+      "value": "TraceCrate is a dynamic digital marketing agency dedicated to propelling businesses in the digital realm."
+    },
+    "home.ServiceTimeline.span.5": {
+      "key": "home.ServiceTimeline.span.5",
+      "page": "Home",
+      "label": "ServiceTimeline · span 5",
+      "value": "Know more"
+    },
+    "home.Statement.p.1": {
+      "key": "home.Statement.p.1",
+      "page": "Home",
+      "label": "Statement · p 1",
+      "value": "If you are"
+    },
+    "home.Statement.p.2": {
+      "key": "home.Statement.p.2",
+      "page": "Home",
+      "label": "Statement · p 2",
+      "value": "for random posting and marketing without focus, these services are not for your brand."
+    },
+    "home.Statement.span.3": {
+      "key": "home.Statement.span.3",
+      "page": "Home",
+      "label": "Statement · span 3",
+      "value": "looking"
+    },
+    "home.Statement.p.4": {
+      "key": "home.Statement.p.4",
+      "page": "Home",
+      "label": "Statement · p 4",
+      "value": "As a leading digital marketing agency,"
+    },
+    "home.Statement.p.5": {
+      "key": "home.Statement.p.5",
+      "page": "Home",
+      "label": "Statement · p 5",
+      "value": "builds a meaningful digital presence through strategy, creativity, and result-driven execution."
+    },
+    "home.Statement.span.6": {
+      "key": "home.Statement.span.6",
+      "page": "Home",
+      "label": "Statement · span 6",
+      "value": "TraceCrate"
+    },
+    "home.WorkCycle.span.1": {
+      "key": "home.WorkCycle.span.1",
+      "page": "Home",
+      "label": "WorkCycle · span 1",
+      "value": "The Wa",
+      "heading": true
+    },
+    "home.WorkCycle.span.2": {
+      "key": "home.WorkCycle.span.2",
+      "page": "Home",
+      "label": "WorkCycle · span 2",
+      "value": "We Work."
+    },
+    "home.WorkCycle.p.3": {
+      "key": "home.WorkCycle.p.3",
+      "page": "Home",
+      "label": "WorkCycle · p 3",
+      "value": "We do not claim to be the best digital marketing agency in Kolkata."
+    },
+    "home.WorkCycle.span.4": {
+      "key": "home.WorkCycle.span.4",
+      "page": "Home",
+      "label": "WorkCycle · span 4",
+      "value": "Work Cycle"
+    },
+    "home.WorkCycle.p.5": {
+      "key": "home.WorkCycle.p.5",
+      "page": "Home",
+      "label": "WorkCycle · p 5",
+      "value": "We prefer proving our value through impactful work and measurable growth."
+    },
+    "home.WorkCycle.p.6": {
+      "key": "home.WorkCycle.p.6",
+      "page": "Home",
+      "label": "WorkCycle · p 6",
+      "value": "We prefer proving our value through impactful work and"
+    },
+    "home.WorkCycle.p.7": {
+      "key": "home.WorkCycle.p.7",
+      "page": "Home",
+      "label": "WorkCycle · p 7",
+      "value": " measurable growth."
+    },
+    "services.ConsultCta.h2.1": {
+      "key": "services.ConsultCta.h2.1",
+      "page": "Services",
+      "label": "ConsultCta · h2 1",
+      "value": "Take your brand to the next level with us",
+      "heading": true
+    },
+    "services.ConsultCta.p.2": {
+      "key": "services.ConsultCta.p.2",
+      "page": "Services",
+      "label": "ConsultCta · p 2",
+      "value": "In this ever-evolving market, don’t let your competitors claim your digital space. Trust Tracecrate,"
+    },
+    "services.ConsultCta.p.3": {
+      "key": "services.ConsultCta.p.3",
+      "page": "Services",
+      "label": "ConsultCta · p 3",
+      "value": ", to unlock consistent and scalable brand growth. Book an appointment today and let’s grow your brand together."
+    },
+    "services.ConsultCta.span.4": {
+      "key": "services.ConsultCta.span.4",
+      "page": "Services",
+      "label": "ConsultCta · span 4",
+      "value": "a premier digital marketing agency"
+    },
+    "services.ConsultCta.h2.5": {
+      "key": "services.ConsultCta.h2.5",
+      "page": "Services",
+      "label": "ConsultCta · h2 5",
+      "value": "If You’re Facing Difficulties In Promoting",
+      "heading": true
+    },
+    "services.ConsultCta.h2.6": {
+      "key": "services.ConsultCta.h2.6",
+      "page": "Services",
+      "label": "ConsultCta · h2 6",
+      "value": "Your Brand Online,",
+      "heading": true
+    },
+    "services.ConsultCta.p.7": {
+      "key": "services.ConsultCta.p.7",
+      "page": "Services",
+      "label": "ConsultCta · p 7",
+      "value": "we are here to serve you as one of the"
+    },
+    "services.ConsultCta.p.8": {
+      "key": "services.ConsultCta.p.8",
+      "page": "Services",
+      "label": "ConsultCta · p 8",
+      "value": "Partner with Trace Crate on your transformative digital journey,"
+    },
+    "services.ConsultCta.p.9": {
+      "key": "services.ConsultCta.p.9",
+      "page": "Services",
+      "label": "ConsultCta · p 9",
+      "value": "and let’s achieve outstanding results together."
+    },
+    "services.ConsultCta.span.10": {
+      "key": "services.ConsultCta.span.10",
+      "page": "Services",
+      "label": "ConsultCta · span 10",
+      "value": "best digital marketing companies in Kolkata."
+    },
+    "services.PartnerGrowth.p.1": {
+      "key": "services.PartnerGrowth.p.1",
+      "page": "Services",
+      "label": "PartnerGrowth · p 1",
+      "value": "( Why We Are The Best )"
+    },
+    "services.PartnerGrowth.h2.2": {
+      "key": "services.PartnerGrowth.h2.2",
+      "page": "Services",
+      "label": "PartnerGrowth · h2 2",
+      "value": "We win when our partners win",
+      "heading": true
+    },
+    "services.PartnerGrowth.p.3": {
+      "key": "services.PartnerGrowth.p.3",
+      "page": "Services",
+      "label": "PartnerGrowth · p 3",
+      "value": "Tracecrate, a digital marketing game changer, doesn’t just deliver services; it drives measurable and sustainable growth for your company. Many business authorities have trusted us because we:"
+    },
+    "services.ServiceHero.span.1": {
+      "key": "services.ServiceHero.span.1",
+      "page": "Services",
+      "label": "ServiceHero · span 1",
+      "value": "Connect your brand with",
+      "heading": true
+    },
+    "services.ServiceHero.p.2": {
+      "key": "services.ServiceHero.p.2",
+      "page": "Services",
+      "label": "ServiceHero · p 2",
+      "value": "70+ Happy Clients"
+    },
+    "services.ServiceList.p.1": {
+      "key": "services.ServiceList.p.1",
+      "page": "Services",
+      "label": "ServiceList · p 1",
+      "value": "No active services yet."
+    },
+    "services.ServiceList.span.2": {
+      "key": "services.ServiceList.span.2",
+      "page": "Services",
+      "label": "ServiceList · span 2",
+      "value": "View Details"
+    },
+    "services.ServicesIntro.h2.1": {
+      "key": "services.ServicesIntro.h2.1",
+      "page": "Services",
+      "label": "ServicesIntro · h2 1",
+      "value": "Fuel your",
+      "heading": true
+    },
+    "services.ServicesIntro.h2.2": {
+      "key": "services.ServicesIntro.h2.2",
+      "page": "Services",
+      "label": "ServicesIntro · h2 2",
+      "value": " with the powerhouse of",
+      "heading": true
+    },
+    "services.ServicesIntro.strong.3": {
+      "key": "services.ServicesIntro.strong.3",
+      "page": "Services",
+      "label": "ServicesIntro · strong 3",
+      "value": "business growth",
+      "heading": true
+    },
+    "services.ServicesIntro.span.4": {
+      "key": "services.ServicesIntro.span.4",
+      "page": "Services",
+      "label": "ServicesIntro · span 4",
+      "value": "online innovation",
+      "heading": true
+    },
+    "services.ServicesIntro.p.5": {
+      "key": "services.ServicesIntro.p.5",
+      "page": "Services",
+      "label": "ServicesIntro · p 5",
+      "value": "Growth is the only goal of every business, and our agency is what turns that into reality."
+    },
+    "services.ServicesIntro.p.6": {
+      "key": "services.ServicesIntro.p.6",
+      "page": "Services",
+      "label": "ServicesIntro · p 6",
+      "value": "Let’s see our core-services:"
+    },
+    "services.ServicesIntro.span.7": {
+      "key": "services.ServicesIntro.span.7",
+      "page": "Services",
+      "label": "ServicesIntro · span 7",
+      "value": "Jump to section ↓"
+    },
+    "services.WhyBest.h2.1": {
+      "key": "services.WhyBest.h2.1",
+      "page": "Services",
+      "label": "WhyBest · h2 1",
+      "value": " we are the best",
+      "heading": true
+    },
+    "services.WhyBest.p.2": {
+      "key": "services.WhyBest.p.2",
+      "page": "Services",
+      "label": "WhyBest · p 2",
+      "value": "Projects Delivered"
+    },
+    "services.WhyBest.p.3": {
+      "key": "services.WhyBest.p.3",
+      "page": "Services",
+      "label": "WhyBest · p 3",
+      "value": "In India"
+    },
+    "services.WhyBest.p.4": {
+      "key": "services.WhyBest.p.4",
+      "page": "Services",
+      "label": "WhyBest · p 4",
+      "value": "Qualified"
+    },
+    "services.WhyBest.h3.5": {
+      "key": "services.WhyBest.h3.5",
+      "page": "Services",
+      "label": "WhyBest · h3 5",
+      "value": "Specialists",
+      "heading": true
+    },
+    "services.WhyBest.p.6": {
+      "key": "services.WhyBest.p.6",
+      "page": "Services",
+      "label": "WhyBest · p 6",
+      "value": "We have a team of some of the best experts to streamline your business with proven optimisation strategies."
+    },
+    "services.WhyBest.h3.7": {
+      "key": "services.WhyBest.h3.7",
+      "page": "Services",
+      "label": "WhyBest · h3 7",
+      "value": "Latest Techniques",
+      "heading": true
+    },
+    "services.WhyBest.p.8": {
+      "key": "services.WhyBest.p.8",
+      "page": "Services",
+      "label": "WhyBest · p 8",
+      "value": "AI-powered"
+    },
+    "services.WhyBest.p.9": {
+      "key": "services.WhyBest.p.9",
+      "page": "Services",
+      "label": "WhyBest · p 9",
+      "value": "Our agency"
+    },
+    "services.WhyBest.h3.10": {
+      "key": "services.WhyBest.h3.10",
+      "page": "Services",
+      "label": "WhyBest · h3 10",
+      "value": "*One-step solution",
+      "heading": true
+    },
+    "services.WhyBest.p.11": {
+      "key": "services.WhyBest.p.11",
+      "page": "Services",
+      "label": "WhyBest · p 11",
+      "value": "Full-Stack SEO Services"
+    },
+    "services.WhyBest.p.12": {
+      "key": "services.WhyBest.p.12",
+      "page": "Services",
+      "label": "WhyBest · p 12",
+      "value": "We Operate"
+    },
+    "services.WhyBest.p.13": {
+      "key": "services.WhyBest.p.13",
+      "page": "Services",
+      "label": "WhyBest · p 13",
+      "value": "Transparent"
+    },
+    "services.WhyBest.h3.14": {
+      "key": "services.WhyBest.h3.14",
+      "page": "Services",
+      "label": "WhyBest · h3 14",
+      "value": "Reporting",
+      "heading": true
+    },
+    "services.WhyBest.p.15": {
+      "key": "services.WhyBest.p.15",
+      "page": "Services",
+      "label": "WhyBest · p 15",
+      "value": "Trademark-Registered Marketing Brand"
+    }
+  }
+}

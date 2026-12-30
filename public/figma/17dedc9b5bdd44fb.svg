@@ -1,0 +1,29 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="78.2" height="80.7767" viewBox="0 0 78.2 80.7767" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 308">
+<g id="Ellipse 4" filter="url(#filter0_di_0_13)">
+<ellipse cx="39.1" cy="36.3884" rx="32.5" ry="33.7884" fill="black"/>
+</g>
+<g id="Group">
+<path id="Vector" d="M55.0296 29.5734V44.4977C55.0297 45.7043 54.5687 46.8653 53.741 47.7431C52.9132 48.621 51.7813 49.1494 50.5768 49.2202L50.2993 49.2281H28.2242C27.0176 49.2281 25.8566 48.7671 24.9788 47.9394C24.1009 47.1116 23.5725 45.9797 23.5017 44.7752L23.4938 44.4977V29.5734L38.3866 39.5024L38.5695 39.6065C38.7851 39.7118 39.0218 39.7665 39.2617 39.7665C39.5016 39.7665 39.7384 39.7118 39.9539 39.6065L40.1369 39.5024L55.0296 29.5734Z" fill="white"/>
+<path id="Vector_2" d="M50.2993 23.9993C52.0023 23.9993 53.4955 24.8981 54.328 26.2494L39.2618 36.2935L24.1956 26.2494C24.591 25.6073 25.1342 25.0692 25.7799 24.6797C26.4255 24.2902 27.155 24.0607 27.9073 24.0103L28.2243 23.9993H50.2993Z" fill="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_di_0_13" x="0" y="0" width="78.2" height="80.7767" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="3.3"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_13"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_13" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="3.2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.5 0"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_0_13"/>
+</filter>
+</defs>
+</svg>
