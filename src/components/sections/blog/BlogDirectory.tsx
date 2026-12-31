@@ -18,7 +18,7 @@ export default function BlogDirectory({
             {highlights.length > 0 && (
                 <div
                     className={
-                        "mx-auto grid max-w-6xl gap-6 px-6 py-10 " +
+                        "mx-auto grid tc-frame gap-6 px-6 py-10 " +
                         (highlights.length > 1
                             ? "md:grid-cols-[1.25fr_1fr]"
                             : "")
@@ -48,7 +48,7 @@ export default function BlogDirectory({
             {categories.length > 1 && (
                 <nav
                     aria-label="Blog category"
-                    className="mx-auto flex max-w-6xl flex-col justify-center gap-2 px-6 pt-8 text-center sm:flex-row sm:flex-wrap md:pt-12"
+                    className="mx-auto flex tc-frame flex-col justify-center gap-2 px-6 pt-8 text-center sm:flex-row sm:flex-wrap md:pt-12"
                 >
                     {categories.map((c) => (
                         <Link

@@ -9,24 +9,24 @@ export default function DontChoose() {
       className="
         w-full overflow-hidden
         bg-[#F4F4F4]
-        py-8 md:py-20 xl:py-[130px]
+        pt-9 pb-5 md:pt-14 md:pb-7
       "
     >
       <div
         className="
           relative mx-auto w-full
-                max-w-[1920px]
+          tc-door
           overflow-hidden bg-black
           text-white
 
-          md:aspect-[1426/622]
+          
           
           md:bg-cover
           md:bg-center
           md:bg-no-repeat
         "
       >
-        <MediaImage src="/tc/door.webp" alt="A person standing in an illuminated doorway" className="absolute inset-0 hidden h-full w-full object-cover md:block" />
+        <MediaImage src="/tc/door.webp" alt="A person standing in an illuminated doorway" className="absolute inset-0 mx-auto hidden h-full w-full max-w-[1426px] object-cover md:block" />
         {/* Main Content */}
         <div
           className="
@@ -35,7 +35,7 @@ export default function DontChoose() {
             px-6 pb-6 pt-3
 
             md:grid
-            md:h-full
+            md:aspect-[1426/622] mx-auto max-w-[1426px]
             md:grid-cols-[53%_9%_38%]
             md:px-[7.5%]
             md:pb-0 md:pt-[3.5%]

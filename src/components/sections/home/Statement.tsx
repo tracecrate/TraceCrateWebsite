@@ -6,12 +6,12 @@ export default function Statement() {
   return (
     <section
       className="
-        relative mx-auto w-full max-w-[1920px]
+        tc-statement relative w-full
         overflow-hidden bg-black text-white
-        px-6 pb-16 pt-6
+        px-6 pb-10 pt-5
         sm:px-12
-        md:px-[7%] md:pb-20 md:pt-8
-        lg:pb-24
+        md:px-[7%] md:pb-12 md:pt-6
+        lg:pb-14
       "
     >
       {/* Top Circular Arrow */}
@@ -19,7 +19,7 @@ export default function Statement() {
         <span
           aria-hidden="true"
           className="
-            flex h-9 w-9 items-center justify-center
+            tc-chevron flex h-9 w-9 items-center justify-center
             rounded-full bg-black
             shadow-[inset_0_0_10px_rgba(255,255,255,0.45)]
             md:h-12 md:w-12
@@ -40,8 +40,8 @@ export default function Statement() {
       {/* Main Content */}
       <div
         className="
-          relative mx-auto mt-8 max-w-[1240px]
-          md:mt-10
+          relative mx-auto mt-5 tc-frame
+          md:mt-6
         "
       >
         {/* First Statement */}
@@ -67,7 +67,7 @@ export default function Statement() {
             height="25"
             viewBox="0 0 24 24"
             fill="none"
-            aria-hidden="true"
+            aria-hidden="true" data-drift=""
             className="mt-3"
           >
             <path
@@ -83,9 +83,9 @@ export default function Statement() {
         <Reveal
           from="translate-x-10"
           className="
-            relative ml-auto mt-12 w-full
-            md:mt-16 md:w-[79%]
-            lg:mt-20
+            relative ml-auto mt-6 w-full
+            md:mt-8 md:w-[79%]
+            lg:mt-10
           "
         >
           <p
@@ -106,7 +106,7 @@ export default function Statement() {
 
         {/* Decorative Diagonal Line */}
         <span
-          aria-hidden="true"
+          aria-hidden="true" data-drift=""
           className="
             absolute bottom-2 left-[7%]
             hidden h-9 w-[3px]
@@ -117,7 +117,7 @@ export default function Statement() {
 
         {/* Decorative Circle */}
         <span
-          aria-hidden="true"
+          aria-hidden="true" data-drift=""
           className="
             absolute -bottom-9 right-[8%]
             h-4 w-4 rounded-full

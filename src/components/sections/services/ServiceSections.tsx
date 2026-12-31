@@ -1,3 +1,4 @@
+import Formatted from "@/components/ui/Formatted";
 import ContactTrigger from "@/components/ui/ContactTrigger";
 
 import MediaImage from "@/components/ui/MediaImage";
@@ -11,7 +12,7 @@ type Item = {
     checklist?: string[];
 };
 export type PageSection = {
-    type: "hero" | "statistics" | "points" | "process" | "benefits" | "cta";
+    type: "hero" | "statistics" | "points" | "process" | "benefits" | "cta" | "text";
     position: number;
     enabled?: boolean;
     layout?: "left" | "right" | "center";
@@ -87,8 +88,53 @@ function Section({
               : s.items || [];
     // Statistics are data, not subheadings. A card without a section heading
     // is an H2 itself; never jump directly from H1 to H3.
-    const ItemHeading = s.type === "statistics" ? "p" : (s.title?.trim() || s.highlight?.trim()) ? "h3" : "h2";
-    const copy = <Copy s={s} service={service} primary={primary} />;
+    if(s.type==="text")return <section className="sc-text"><Formatted value={s.description||""}/></section>;
+    const ItemHeading = s.type === "statistics" ? "p" : s.type === "points" ? "h2" : (s.title?.trim() || s.highlight?.trim()) ? "h3" : "h2";
+    if (s.type === "benefits") {
+        const title = s.title?.trim() || "";
+        const [first, ...rest] = title.split(/\s+/);
+        const slots = Array.from({length:6}, (_,i)=>items[i] || {} as Item);
+        const shown = (item:Item,i:number) => i<3 ? item.image_url : item.title?.trim() || item.description?.trim() || (i!==4 && item.checklist?.[0]);
+        if (!slots.some(shown)) return null;
+        return <section className="sc-benefits tc-why">
+            {s.badge?.trim() && <span className="sc-label">{s.badge}</span>}
+            {title && <h2><span>{first}</span> {rest.join(" ")}</h2>}
+            <div className="why-grid">
+                {slots.map((item,i)=>shown(item,i) && (i<3 ?
+                    <div key={i} className={"why-photo why-"+i}>
+                        <MediaImage src={item.image_url!} alt={item.image_alt || ""} title={item.image_title}/>
+                    </div> :
+                    <div key={i} className={"why-text why-"+i}>
+                        {i!==4 && item.checklist?.[0] && <span>{item.checklist[0]}</span>}
+                        {item.title && <ItemHeading>{item.title}</ItemHeading>}
+                        {item.description && <p>{item.description}</p>}
+                    </div>
+                ))}
+            </div>
+        </section>;
+    }
+    const copy = s.type === "points"
+        ? (s.badge?.trim() && <div className="sc-copy"><span className="sc-label">{s.badge}</span></div>)
+        : <Copy s={s} service={service} primary={primary} />;
+    if (s.type === "points" && !items.length) return null;
+    if (s.type === "process") {
+        const steps = items.filter(item => item.title?.trim() || item.description?.trim());
+        if (!steps.length && !s.title && !s.highlight && !s.description) return null;
+        return <section className="sc-process">
+            {copy}
+            {!!steps.length && <ol className="tc-steps">
+                {steps.map((step, i) => (
+                    <li key={i} style={{gridRow: (Math.floor(i / 2) * 3 + i % 2 + 1) + " / span 2"}}>
+                        <span aria-hidden="true">{i + 1}</span>
+                        <div>
+                            {step.title && <ItemHeading>{step.title}</ItemHeading>}
+                            {step.description && <p>{step.description}</p>}
+                        </div>
+                    </li>
+                ))}
+            </ol>}
+        </section>;
+    }
     if (s.type === "hero" || s.type === "cta") {
         const src = s.image_url || (s.type==="hero" ? service.media?.banner_image_url : undefined);
         return (
@@ -121,9 +167,6 @@ function Section({
                             <MediaImage src={item.image_url} alt={item.image_alt ?? item.title ?? ""} title={item.image_title} />
                         )}
                         <div>
-                            {s.type === "process" && (
-                                <b aria-hidden="true">•</b>
-                            )}
                             {item.title?.trim() && <ItemHeading className="sc-item-title">{item.title}</ItemHeading>}
                             {item.description && <p>{item.description}</p>}
                             {!!item.checklist?.length && (

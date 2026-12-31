@@ -1,0 +1,28 @@
+.panel {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+.panel::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+@media (min-width: 1024px) {
+  .panel {
+    --edge: min(1.85em, 12svh);
+    --soft: linear-gradient(to bottom,
+      transparent 0, rgba(0,0,0,.12) calc(var(--edge) * .22),
+      rgba(0,0,0,.86) calc(var(--edge) * .78), black var(--edge),
+      black calc(100% - var(--edge)),rgba(0,0,0,.86) calc(100% - var(--edge) * .78),
+      rgba(0,0,0,.12) calc(100% - var(--edge) * .22), transparent 100%);
+    overflow-y: auto;
+    max-height: min(52svh, 7.3em);
+    padding-block: var(--edge);
+    margin-top: calc(-1 * var(--edge));
+    -webkit-mask-image: var(--soft);
+    mask-image: var(--soft);
+  }
+}

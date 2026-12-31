@@ -1,4 +1,5 @@
-import { notFound, permanentRedirect } from "next/navigation";
+import {published} from "@/lib/sections";
+import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { getService, getServices } from "@/lib/api";
 import { fallbackServices } from "@/content/fallbackServices";
 import JsonLd from "@/components/seo/JsonLd";
@@ -22,7 +23,7 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const s = await getService(slug);
-  return s
+  return s && published(s).length
     ? {
         ...pageMeta(
           cleanTitle(s.seo?.meta_title) || s.title + " | TraceCrate",
@@ -41,6 +42,7 @@ export default async function Page({ params }: Props) {
   const { slug } = await params;
   const service = await getService(slug);
   if (!service) notFound();
+  if (!published(service).length) redirect("/services?missing="+encodeURIComponent(service.slug));
   if (service.slug !== slug) {
     permanentRedirect("/services/" + encodeURIComponent(service.slug));
   }

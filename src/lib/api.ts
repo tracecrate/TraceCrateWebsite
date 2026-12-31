@@ -49,7 +49,7 @@ function withServiceKey(service: Service) {
 
 export async function getServices(usePreview = true) {
   const response=await read<Page<Service>>("/services?per_page=50&page=1");
-  if(!response) return usePreview ? fallbackServices : [];
+  if(!response) return [];
   if((response.last_page||1)<=1) return response.data.map(withServiceKey).filter(s=>s.slug);
   return (await collection<Service>("/services")).map(withServiceKey).filter(s=>s.slug);
 }
@@ -59,9 +59,7 @@ export const getService = cache(async (slug: string) => {
   if (!key) return null;
   const response=await read<{data:Service}>("/services/" + encodeURIComponent(key));
   if(response?.data) return withServiceKey(response.data);
-  // Use design preview only when the API itself is unavailable, not for unpublished records.
-  const available=await read<Page<Service>>("/services?per_page=1");
-  return available ? null : fallbackServices.find(s=>s.slug===key)||null;
+  return null;
 });
 
 export const getTeam = () => collection<Member>("/teams");
@@ -84,3 +82,4 @@ export const sendEnquiry = (body: Record<string, string>) =>
     headers: { Accept: "application/json", "Content-Type": "application/json" },
     body: JSON.stringify(body),
   });
+export const getStory=()=>read<{data:{images:Record<string,{url:string;title:string;alt:string}>}}>("/site-content")

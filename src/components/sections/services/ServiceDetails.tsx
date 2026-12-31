@@ -12,7 +12,7 @@ export function ServiceFeatures({
   return (
     <section
       id="service-list"
-      className="scroll-mt-28 mx-auto max-w-6xl space-y-6 px-6 py-12"
+      className="scroll-mt-28 mx-auto tc-frame space-y-6 px-6 py-12"
     >
       {items.map(([title, text, ...points], index) => (
         <Reveal key={title}>

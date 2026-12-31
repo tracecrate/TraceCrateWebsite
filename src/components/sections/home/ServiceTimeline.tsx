@@ -2,7 +2,8 @@
 import TextSlot from "@/components/ui/TextSlot";
 
 import MediaImage from "@/components/ui/MediaImage";
-import Link from "next/link";
+import DetailLink from "@/components/ui/DetailLink";
+import {published} from "@/lib/sections";
 import Reveal from "@/components/ui/Reveal";
 import Tag from "@/components/ui/Tag";
 import type { Service } from "@/lib/api";
@@ -15,12 +16,12 @@ export default function ServiceTimeline({ services }: { services: Service[] }) {
       className="
         relative w-full overflow-hidden
         bg-[#F4F4F4]
-        py-16 md:py-24 xl:py-[110px]
+        pt-10 pb-6 md:pt-14 md:pb-8
       "
     >
       <div
         className="
-          mx-auto w-full max-w-[1440px]
+          mx-auto w-full tc-frame
           px-5 md:px-10 xl:px-[117px]
         "
       >
@@ -126,7 +127,7 @@ export default function ServiceTimeline({ services }: { services: Service[] }) {
 
             {/* Decorative Black Dot */}
             <span
-              aria-hidden="true"
+              aria-hidden="true" data-drift=""
               className="
                 pointer-events-none
                 absolute left-[13%] top-[43%]
@@ -138,7 +139,7 @@ export default function ServiceTimeline({ services }: { services: Service[] }) {
 
             {/* Decorative Rounded Square */}
             <span
-              aria-hidden="true"
+              aria-hidden="true" data-drift=""
               className="
                 pointer-events-none
                 absolute right-[9%] top-0
@@ -151,7 +152,7 @@ export default function ServiceTimeline({ services }: { services: Service[] }) {
 
             {/* Decorative Diagonal Line */}
             <span
-              aria-hidden="true"
+              aria-hidden="true" data-drift=""
               className="
                 pointer-events-none
                 absolute bottom-[20%] left-[16%]
@@ -164,7 +165,7 @@ export default function ServiceTimeline({ services }: { services: Service[] }) {
 
             {/* Decorative Circle */}
             <span
-              aria-hidden="true"
+              aria-hidden="true" data-drift=""
               className="
                 pointer-events-none
                 absolute bottom-[18%] right-[10%]
@@ -415,7 +416,7 @@ export default function ServiceTimeline({ services }: { services: Service[] }) {
                         "
                         >
                           <MediaImage
-                            style={media?.icon_svg_url ? {filter:"contrast(.5) brightness(2.2)"} : undefined}
+                            style={media?.icon_svg_url ? {filter:"brightness(0) invert(1)"} : undefined}
                             src={media?.icon_svg_url || `/tc/s${i % 6}.webp`}
                             alt={media?.icon_alt || ""} title={media?.icon_title}
                             loading="lazy"
@@ -478,7 +479,7 @@ export default function ServiceTimeline({ services }: { services: Service[] }) {
                     `}
                     >
                       <Reveal from="translate-y-4">
-                        <Link
+                        <DetailLink title={title} available={published(services[i]).length>0}
                           href={href}
                           aria-label={`Know more about ${title}`}
                           className={`
@@ -585,7 +586,7 @@ export default function ServiceTimeline({ services }: { services: Service[] }) {
                               strokeLinejoin="round"
                             />
                           </svg>
-                        </Link>
+                        </DetailLink>
                       </Reveal>
                     </div>
 

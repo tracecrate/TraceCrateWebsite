@@ -17,7 +17,7 @@ const benefits = [
 
 function BenefitList({ items }: { items: string[] }) {
   return (
-    <ul className="m-0 grid list-none gap-y-6 p-0 text-[clamp(14px,3.8vw,17px)] font-normal leading-[1.33] text-[#222] md:gap-y-[min(1.65vw,24px)] md:text-[clamp(13px,1.04vw,15px)] md:leading-[1.24]">
+    <ul className="m-0 grid list-none gap-y-6 p-0 text-[clamp(14px,3.8vw,17px)] font-normal leading-[1.33] text-[#222] md:gap-y-[min(1.65vw,24px)] md:text-[clamp(.875rem,1.05vw,1rem)] md:leading-[1.24]">
       {items.map((item) => (
         <li key={item} className="flex items-start gap-[0.9em]">
           <svg
@@ -42,7 +42,7 @@ export function PartnerGrowth() {
     >
       <div
         className="
-          mx-auto grid max-w-[1440px] grid-cols-1 gap-y-5
+          mx-auto grid tc-frame grid-cols-1 gap-y-5
           px-[8%] pb-12 pt-9
           md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]
           md:gap-x-[10.65%] md:gap-y-0
@@ -56,7 +56,7 @@ export function PartnerGrowth() {
               <p className="w-fit bg-gradient-to-r from-[#1ab3b2] to-[#0d6060] bg-clip-text text-[clamp(20px,6vw,32px)] font-extrabold leading-[1.2] text-transparent md:text-[min(2.78vw,40px)]"><TextSlot slot="services.PartnerGrowth.p.1" fallback={"( Why We Are The Best )"} /></p>
               <h2
                 id="partner-growth-title"
-                className="mt-3 text-[clamp(21px,5.65vw,32px)] font-extrabold leading-[1.2] md:mt-[min(2vw,29px)] md:w-[114%] md:text-[min(2.78vw,40px)]"
+                className="mt-3 text-[clamp(21px,5.65vw,32px)] font-extrabold leading-[1.2] md:mt-[min(2vw,29px)]  md:text-[min(2.78vw,40px)]"
               ><TextSlot slot="services.PartnerGrowth.h2.2" fallback={"We win when our partners win"} /></h2>
               <p className="mb-4 mt-5 text-[clamp(14px,3.8vw,17px)] font-medium leading-[1.44] md:my-[min(1.38vw,20px)] md:max-w-[88%] md:text-[clamp(14px,1.25vw,18px)]"><TextSlot slot="services.PartnerGrowth.p.3" fallback={"Tracecrate, a digital marketing game changer, doesn’t just deliver services; it drives measurable and sustainable growth for your company. Many business authorities have trusted us because we:"} /></p>
               <BenefitList items={benefits.slice(0, 4)} />
@@ -67,10 +67,10 @@ export function PartnerGrowth() {
         <div className="min-w-0 md:col-start-2 md:row-start-1">
           <Reveal>
             <MediaImage
-              src="/tc/services/marketing.webp"
+              src="/tc/services/fig-solutions.webp"
               alt="Marketing Solutions — event, concept, design"
               loading="lazy"
-              className="block aspect-[114/66] w-full rounded-[14px] bg-black object-cover object-center md:aspect-[277/352] md:rounded-[16px]"
+              className="block aspect-[114/66] w-full rounded-[14px] bg-black object-contain object-center md:aspect-[277/352] md:rounded-[16px]"
             />
           </Reveal>
         </div>
@@ -84,7 +84,7 @@ export function PartnerGrowth() {
         <div className="min-w-0 md:col-start-1 md:row-start-2">
           <Reveal>
             <MediaImage
-              src="/tc/services/results.webp"
+              src="/tc/services/fig-chalkboard.webp"
               alt="Result Oriented chalkboard with marketing performance icons"
               loading="lazy"
               className="block aspect-[114/78] w-full rounded-[14px] object-cover object-center md:aspect-[277/237] md:rounded-[16px]"

@@ -13,10 +13,8 @@ const steps = [
     icon: "strategy",
     angle: 0,
     dark: true,
-    anchor: "start",
-    ix: 224,
-    iy: 90,
-    x: 258,
+    anchor: "middle",
+    x: 300,
     y: 80,
     pop: "hover:-translate-y-3 focus:-translate-y-3",
     lines: [
@@ -31,10 +29,8 @@ const steps = [
     angle: 90,
     dark: false,
     anchor: "middle",
-    ix: 509,
-    iy: 244,
     x: 509,
-    y: 288,
+    y: 270,
     pop: "hover:translate-x-3 focus:translate-x-3",
     lines: [
       "Bringing the",
@@ -49,10 +45,8 @@ const steps = [
     icon: "analyse",
     angle: 180,
     dark: true,
-    anchor: "start",
-    ix: 218,
-    iy: 508,
-    x: 252,
+    anchor: "middle",
+    x: 300,
     y: 498,
     pop: "hover:translate-y-3 focus:translate-y-3",
     lines: [
@@ -67,10 +61,8 @@ const steps = [
     angle: 270,
     dark: false,
     anchor: "middle",
-    ix: 91,
-    iy: 238,
     x: 91,
-    y: 282,
+    y: 263,
     pop: "hover:-translate-x-3 focus:-translate-x-3",
     lines: [
       "Maximising",
@@ -102,7 +94,7 @@ export default async function WorkCycle() {
   return (
     <section
       id="work-cycle"
-      className="relative isolate mb-10 w-full overflow-hidden"
+      className="relative isolate mb-0 w-full overflow-hidden"
     >
       {/* =========================================
           RESPONSIVE HEADING
@@ -111,7 +103,7 @@ export default async function WorkCycle() {
       <div
         className={`
           font-workflow
-          relative pt-16 md:pt-20
+          relative pt-6 md:pt-8
         `}
       >
         {/* The Way */}
@@ -203,7 +195,7 @@ export default async function WorkCycle() {
           relative bg-black
           px-5 pb-5 pt-5
           text-center text-white
-          md:px-10 md:pb-24 md:pt-12
+          md:px-10 md:pb-14 md:pt-12
         "
       >
         {/* Section Description */}
@@ -329,19 +321,6 @@ export default async function WorkCycle() {
                     fill={s.dark ? "#ffffff" : "#000000"}
                     textAnchor={s.anchor}
                   >
-                    {/* Original Icon */}
-                    <image
-                      href={images[`/tc/${s.icon}.png`]?.url || `/tc/${s.icon}.webp`}
-                      x={s.ix - 23}
-                      y={s.iy - 23}
-                      width="46"
-                      height="46"
-                    >
-                      {images[`/tc/${s.icon}.png`]?.title?.trim() && (
-                        <title>{images[`/tc/${s.icon}.png`].title}</title>
-                      )}
-                    </image>
-
                     {/* Step Title */}
                     <text x={s.x} y={s.y} fontSize="18" fontWeight="700">
                       {s.title}
@@ -363,7 +342,7 @@ export default async function WorkCycle() {
                 </g>
               ))}
 
-              {/* Step Number Badges */}
+              {/* Step icons */}
               {badges.map(([cx, cy], i) => (
                 <g
                   key={i}
@@ -380,10 +359,10 @@ export default async function WorkCycle() {
                     strokeWidth="2"
                   />
 
-                  <text x={cx} y={cy + 5} fontSize="15" fontWeight="500">
-                    0{i + 1}
-                  </text>
-                </g>
+                  <image href={images[`/tc/${steps[i].icon}.png`]?.url || `/tc/${steps[i].icon}.webp`}
+                    x={cx-13} y={cy-13} width="26" height="26"
+                    style={{filter:"brightness(0) invert(1)"}} />
+</g>
               ))}
 
               {/* Inner Circle */}
@@ -481,7 +460,7 @@ export default async function WorkCycle() {
                         font-medium text-white
                       "
                     >
-                      {String(index + 1).padStart(2, "0")}
+                      <MediaImage src={`/tc/${step.icon}.webp`} alt="" className="size-6 object-contain brightness-0 invert"/>
                     </span>
                   </div>
                 </Reveal>
@@ -514,21 +493,6 @@ export default async function WorkCycle() {
                       }
                     `}
                   >
-                    {/* Step Icon */}
-                    <MediaImage
-                      src={`/tc/${step.icon}.webp`}
-                      alt=""
-                      loading="lazy"
-                      className="
-                        h-11 w-11
-                        object-contain
-                        transition-transform
-                        duration-300
-                        group-hover:scale-110
-                        motion-reduce:transition-none
-                      "
-                    />
-
                     {/* Step Title */}
                     <h3
                       className="
@@ -582,27 +546,10 @@ export default async function WorkCycle() {
         </div>
       </div>
 
-      {/* =========================================
-          DESKTOP BOTTOM STATEMENT
-          Original overlapping effect
-      ========================================= */}
-<p
-  className="
-    relative z-10 hidden
-    -mt-[1.4em]
-    px-5 text-center
-    text-[clamp(1rem,2.6vw,2.4rem)]
-    font-bold leading-[1.4]
-    text-white
-    md:block
-  "
->
-  <TextSlot slot="home.WorkCycle.p.6" fallback={"We prefer proving our value through impactful work and"} />
-  <br className="hidden md:block" />
-  <span className="text-black">
-    <TextSlot slot="home.WorkCycle.p.7" fallback={" measurable growth."} />
-  </span>
-</p>
+      <div className="hidden md:block text-center font-bold text-[clamp(1rem,2.55vw,2.25rem)] leading-[1.4]">
+        <p className="bg-black text-white"><span className="tc-frame mx-auto block"><TextSlot slot="home.WorkCycle.p.6" fallback="We prefer proving our value through impactful work and" /></span></p>
+        <p className="bg-[#f6f6f6] text-black"><TextSlot slot="home.WorkCycle.p.7" fallback="measurable growth." /></p>
+      </div>
     </section>
   );
 }

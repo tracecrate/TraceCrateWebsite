@@ -15,12 +15,12 @@ export default function Faq({ items = faqs.filter(([,a])=>a!=="Add answer.") }: 
     >
       <div
         className="
-          mx-auto w-full max-w-[1440px]
+          mx-auto w-full tc-frame
 
           px-[28px] pb-[65px] pt-[55px]
 
           md:px-[7.5%]
-          md:pb-[100px] md:pt-[70px]
+          md:pb-14 md:pt-8
 
           xl:px-[108px]
           xl:pb-[215px] xl:pt-[75px]

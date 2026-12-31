@@ -5,7 +5,7 @@ import Link from "next/link";
 export function ConsultCta({ showIntro = true }: { showIntro?: boolean }) {
   return (
     <section className={` bg-[#f5f5f5] text-center text-black`}>
-      <div className="mx-auto max-w-[1440px] px-[7.5%] py-10 md:py-[min(5vw,72px)]">
+      <div className="mx-auto tc-frame px-[7.5%] py-10 md:py-[min(5vw,72px)]">
         {showIntro && (
           <div className="mx-auto mb-12 max-w-4xl">
             <h2 className="text-2xl font-bold md:text-3xl"><TextSlot slot="services.ConsultCta.h2.1" fallback={"Take your brand to the next level with us"} /></h2>

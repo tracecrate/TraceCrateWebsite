@@ -13,7 +13,7 @@ export default function AboutHero() {
     >
       <div
         className="
-          relative mx-auto w-full max-w-[1440px]
+          relative mx-auto w-full tc-frame
 
           px-[8%]
           pb-[40px]

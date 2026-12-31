@@ -1,3 +1,4 @@
+import ReadingPanel from "./ReadingPanel";
 
 import TextSlot from "@/components/ui/TextSlot";
 
@@ -14,12 +15,12 @@ function Row({
   children: React.ReactNode;
 }) {
   return (
-    <div className="grid gap-8 pb-16 md:pb-[180px] md:grid-cols-[1fr_2fr]">
+    <div className="grid gap-8 pb-10 last:pb-0 md:pb-[clamp(44px,4vw,64px)] md:last:pb-0 md:grid-cols-[1fr_2fr]">
       <div>
         <p className="font-mono text-xs">{kicker}</p>
         <h2 className="text-3xl font-extrabold md:text-[48px]">{title}</h2>
       </div>
-      <Reveal className="space-y-5 text-lg font-bold md:text-[clamp(22px,2.3vw,32px)]">{children}</Reveal>
+      <Reveal className="min-w-0"><ReadingPanel title={title}>{children}</ReadingPanel></Reveal>
     </div>
   );
 }
@@ -27,7 +28,7 @@ export default function AboutIntro() {
   return (
     <section
       id="about"
-      className="mx-auto max-w-[1440px] px-[8.3%] py-16 md:pt-[60px]"
+      className="mx-auto tc-frame px-[8.3%] pt-6 pb-9 md:pt-8 md:pb-12"
     >
       <Row kicker="This is not" title="About Us">
         <p><TextSlot slot="home.AboutIntro.p.1" fallback={"We won’t impress you with oversized claims, a polished gallery of past wins, or a list of prestigious clients."} /></p>

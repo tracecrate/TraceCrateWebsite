@@ -16,7 +16,7 @@ const metrics = [
 const base = "/tc/services/";
 
 const wrap =
-    "mx-auto max-w-[1440px] px-[8.25%] md:pl-[min(10.4167vw,150px)] md:pr-[min(7.6389vw,110px)]";
+    "mx-auto tc-frame px-[8.25%] md:pl-[min(10.4167vw,150px)] md:pr-[min(7.6389vw,110px)]";
 
 type PageHeroProps = {
     image?: string; mobileImage?:string; imageAlt?:string; imageTitle?:string;
@@ -29,7 +29,7 @@ type PageHeroProps = {
 };
 
 export function ServiceHero({
-    image = "hero.webp", mobileImage, imageAlt="", imageTitle,
+    image = "fig-office.webp", mobileImage, imageAlt="Sunlit office with a desk and plants", imageTitle,
 
     kicker,
     before,
@@ -280,6 +280,7 @@ export function ServiceHero({
                     object-center
                   `}
                                 />
+                                {image==="fig-office.webp" && <span className="absolute left-[30%] top-[15%] font-semibold leading-[1.4] text-black/30 text-[clamp(14px,4vw,26px)] md:text-[clamp(18px,2vw,34px)]">We Build<br/>Brand That<br/>People Love</span>}
                             </div>
                         </div>
                     </Reveal>

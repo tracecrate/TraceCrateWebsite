@@ -26,7 +26,7 @@ const descriptionOf = (blog: Blog) =>
   cleanDescription(blog.seo?.meta_description) ||
   cleanDescription(blog.excerpt) ||
   cleanDescription(blog.elements?.find((block) => block.type === "paragraph")?.text) ||
-  cleanDescription(blog.body) ||
+  cleanDescription(blog.body?.startsWith("TC1:")?"":blog.body) ||
   cleanTitle(blog.title);
 
 const imageOf = (blog: Blog) => blogImage(blog, "hero")?.src;

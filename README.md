@@ -14,6 +14,6 @@ Fixed text and design images come from src/content/site-content.json and public/
 
 The footer uses connect@tracecrate.com and TraceCrate copyright. Social icons share the website because verified profile URLs were not supplied. The sharing image on a blog or service is Open Graph and Twitter metadata. Check it on a public URL after deployment. Third-party preview caches may retain old artwork.
 
-The public site reads the main article and its ordered blocks, preserves old aggregated body content without duplicating the same text, and renders supported inline formatting as React elements. Previously overwritten source text can only be recovered from a backup. No general CMS text or image overrides are fetched. Existing service preview data remains a fallback when the backend is unreachable.
+The public site reads the main article and its ordered blocks, preserves old aggregated body content without duplicating the same text, and renders supported inline formatting as React elements. Previously overwritten source text can only be recovered from a backup. About reads four Our Story images from the content API. Rich text is stored as TC1-prefixed JSON and rendered with a restricted set of React elements. Existing service preview data remains a fallback when the backend is unreachable.
 
 The production build passed locally. The blog upload flow was exercised with a local API and SQLite. The live domain, production uploads, third-party sharing previews and pixel-by-pixel comparisons on every display were not tested.

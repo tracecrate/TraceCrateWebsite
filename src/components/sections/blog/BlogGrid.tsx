@@ -107,7 +107,7 @@ export function PostCard({
 }
 export default function BlogGrid({ blogs }: { blogs: Blog[] }) {
     return (
-        <div className="mx-auto grid max-w-6xl gap-5 px-6 py-10 md:pt-16 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mx-auto grid tc-frame gap-5 px-6 py-10 md:pt-16 sm:grid-cols-2 lg:grid-cols-3">
             {blogs.map((post, index) => (
                 <PostCard key={post.uuid} post={post} index={index} />
             ))}

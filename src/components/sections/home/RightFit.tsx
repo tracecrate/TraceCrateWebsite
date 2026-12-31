@@ -10,24 +10,24 @@ export default function RightFit() {
       className="
         relative w-full overflow-hidden
         bg-[#F4F4F4]
-        py-7 md:py-20 xl:py-[110px]
+        pt-5 pb-0 md:pt-7
       "
     >
       <div
         className="
           relative mx-auto w-full
-          max-w-[1920px]
+          tc-fit
           overflow-hidden bg-black text-white
 
-          px-[28px] pb-[28px] pt-[150px]
+          px-[28px] pb-[28px] pt-[56px]
 
           md:px-[7%]
           md:pb-[70px] md:pt-[90px]
 
-          xl:min-h-[939px]
+          
           xl:px-[156px]
-          xl:pb-[100px]
-          xl:pt-[145px]
+          xl:pb-[68px]
+          xl:pt-[80px]
         "
       >
         {/* =====================================
@@ -67,7 +67,7 @@ export default function RightFit() {
         >
           {/* Top Curved Arrow */}
           <svg
-            aria-hidden="true"
+            aria-hidden="true" data-drift=""
             viewBox="0 0 150 65"
             fill="none"
             className="
@@ -186,7 +186,7 @@ export default function RightFit() {
 
           {/* Bottom Curved Arrow */}
           <svg
-            aria-hidden="true"
+            aria-hidden="true" data-drift=""
             viewBox="0 0 150 65"
             fill="none"
             className="

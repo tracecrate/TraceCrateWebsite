@@ -38,7 +38,7 @@ function NavbarView({ path }: { path: string }) {
     <header
       className="
         fixed inset-x-0 top-0 z-50
-        mx-auto w-full max-w-[1440px]
+        mx-auto tc-frame
         px-4 pt-4
         sm:px-8
         md:px-[6%]

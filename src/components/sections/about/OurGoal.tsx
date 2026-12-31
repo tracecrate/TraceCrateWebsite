@@ -45,7 +45,7 @@ export default function OurGoal() {
     >
       <div
         className="
-          mx-auto w-full max-w-[1440px]
+          mx-auto w-full tc-frame
 
           px-[8.5%]
 

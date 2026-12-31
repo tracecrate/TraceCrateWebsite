@@ -14,15 +14,15 @@ export default function OurTeam({ team }: { team: Member[] }) {
         pb-[30px]
 
         md:pt-[65px]
-        md:pb-[100px]
+        md:pb-14
 
         lg:pt-[75px]
-        lg:pb-[165px]
+        lg:pb-16
       `}
     >
       <div
         className="
-          mx-auto w-full max-w-[1440px]
+          mx-auto w-full tc-frame
 
           px-[8.5%]
 

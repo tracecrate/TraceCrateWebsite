@@ -1,3 +1,4 @@
+import Formatted from "@/components/ui/Formatted";
 import MediaImage from "@/components/ui/MediaImage";
 import Link from "next/link";
 import type { Blog } from "@/lib/api";
@@ -89,7 +90,9 @@ export default function Article({
         "/blog?category=" +
         encodeURIComponent(post.category?.slug || "general") +
         "#posts";
-    const parts = post.title.split(/(\*\*[^*]+\*\*|\bdigital\b)/gi);
+    const highlight=post.seo?.highlight?.trim()||"";
+    const index=highlight?post.title.indexOf(highlight):-1;
+    const parts=index>=0?[post.title.slice(0,index),highlight,post.title.slice(index+highlight.length)]:post.title.split(/(\*\*[^*]+\*\*)/gi);
     return (
         <div className="story-shell">
             <div className="story-frame">
@@ -148,11 +151,11 @@ export default function Article({
                         <div className="story-date">
                             {date && (
                                 <time dateTime={date}>
-                                    {new Date(date).toLocaleDateString(
+                                    {new Date(date).toLocaleString(
                                         "en-US",
                                         {
                                             dateStyle: "medium",
-                                            timeZone: "UTC",
+                                            timeZone: "Asia/Kolkata", timeStyle:"short",
                                         },
                                     )}
                                 </time>
@@ -178,9 +181,10 @@ export default function Article({
                                 )}
                             </figure>
                         )}
-                        {mainText && <ArticleBlocks blocks={[{type:'paragraph',text:mainText,sort_order:0}]}/>}
+                        {mainText?.startsWith("TC1:")?<div className="story-copy"><Formatted value={mainText}/></div>:mainText && <ArticleBlocks blocks={[{type:'paragraph',text:mainText,sort_order:0}]}/>}
                         {!!post.elements?.length && <ArticleBlocks blocks={post.elements}/>}
                         {!mainText && !post.elements?.length && <p>{post.excerpt}</p>}
+                        {post.seo?.link && /^https?:\/\//i.test(post.seo.link) && <a className="article-source" href={post.seo.link}>Related resource ↗</a>}
                         <Share post={post} />
                     </div>
                 </article>

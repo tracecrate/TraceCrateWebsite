@@ -2,7 +2,7 @@
 import TextSlot from "@/components/ui/TextSlot";
 import Tag from "@/components/ui/Tag";
 
-const wrap = "mx-auto max-w-[1440px] px-6 md:px-16 lg:px-24";
+const wrap = "mx-auto tc-frame px-6 md:px-16 lg:px-24";
 
 export function WhyBest() {
   return (

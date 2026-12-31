@@ -1,4 +1,5 @@
 
+import {getStory} from "@/lib/api";
 import TextSlot from "@/components/ui/TextSlot";
 
 import MediaImage from "@/components/ui/MediaImage";
@@ -30,7 +31,8 @@ const storyImages = [
   },
 ];
 
-export default function OurStory() {
+export default async function OurStory() {
+  const photos=(await getStory())?.data?.images;
   return (
     <section
       id="our-story"
@@ -42,7 +44,7 @@ export default function OurStory() {
     >
       <div
         className="
-          mx-auto w-full max-w-[1440px]
+          mx-auto w-full tc-frame
 
           px-[8.5%]
           pt-[48px]
@@ -53,11 +55,11 @@ export default function OurStory() {
           md:pb-[80px]
 
           lg:pt-[80px]
-          lg:pb-[110px]
+          lg:pb-14
 
           xl:px-[108px]
-          xl:pt-[96px]
-          xl:pb-[140px]
+          xl:pt-16
+          xl:pb-16
         "
       >
         {/* =====================================
@@ -250,8 +252,9 @@ export default function OurStory() {
 
                 {item.src ? (
                   <MediaImage
-                    src={item.src}
-                    alt={item.alt}
+                    src={photos?.["/tc/story-"+item.id+".png"]?.url || item.src}
+                    title={photos?.["/tc/story-"+item.id+".png"]?.title||item.alt}
+                    alt={photos?.["/tc/story-"+item.id+".png"]?.alt||item.alt}
                     fill
                     sizes="
                       (max-width: 767px) 83vw,

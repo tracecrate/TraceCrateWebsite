@@ -11,7 +11,6 @@
       transform: translateY(-14px) rotate(8deg);
     }
   }
-
   @keyframes rise {
     from {
       opacity: 0;
@@ -23,7 +22,6 @@
 html {
   scroll-behavior: smooth;
 }
-
 button {
   cursor: pointer;
 }
@@ -35,87 +33,69 @@ button {
     scroll-behavior: auto !important;
   }
 }
-
 @theme {
   --font-sans: "Montserrat Variable", sans-serif;
   --font-mono: "Roboto Mono Variable", monospace;
 }
-
 .font-workflow {
   font-family: "Inter Variable", sans-serif;
 }
 
 /* Move only decorative marks, so the text and link targets stay still. */
 @keyframes tc-drift {
-
-  0%,
-  100% {
-    transform: translate3d(0, 0, 0) rotate(-2deg)
-  }
-
-  50% {
-    transform: translate3d(3px, -7px, 0) rotate(5deg)
-  }
+  0%,100% { transform: translate3d(0,0,0) rotate(-3deg) }
+  50% { transform: translate3d(3px,-9px,0) rotate(6deg) }
 }
-
 @media (prefers-reduced-motion:no-preference) {
-
-  #home>[aria-hidden=true]:first-child>*,
-  .hero-drift,
-  .hero-ornaments i,
-  .story-header:before,
-  .story-header:after,
-  .story-triangle,
-  .story-panel:before,
-  #blog-hero:before,
-  #blog-hero:after {
-    animation: tc-drift 7s ease-in-out infinite
-  }
-
-  #home>[aria-hidden=true]:first-child> :nth-child(even) {
-    animation-delay: -3s
-  }
-
-  .hero-ornaments i:nth-child(even),
-  .hero-drift:nth-child(even),
-  .story-header:after,
-  #blog-hero:after {
-    animation-delay: -3.5s
-  }
+  [data-drift], #home > [aria-hidden=true]:first-child > *, .hero-drift, .hero-ornaments i,
+  .story-header:before, .story-header:after, .story-triangle, .story-panel:before,
+  #blog-hero:before, #blog-hero:after {animation:tc-drift 7s ease-in-out infinite}
+  #home > [aria-hidden=true]:first-child > :nth-child(even) {animation-delay:-3s}
+  .hero-ornaments i:nth-child(even),.hero-drift:nth-child(even), .story-header:after,#blog-hero:after { animation-delay:-3.5s }
 }
-
-@media(min-width:900px) {
-
-  #blog-hero:before,
-  #blog-hero:after {
-    content: "";
-    position: absolute;
-    top: 40%;
-    left: 5%;
-    width: 18px;
-    height: 18px;
-    border: 2px solid;
-    border-radius: 5px;
-    pointer-events: none
-  }
-
-  #blog-hero:after {
-    top: 74%;
-    left: 93%;
-    border-radius: 100%
-  }
+@media(min-width:900px){
+  #blog-hero:before,#blog-hero:after{content:"";position:absolute;top:40%;left:5%;width:18px;height:18px;border:2px solid;border-radius:5px;pointer-events:none}
+  #blog-hero:after{top:74%;left:93%;border-radius:100%}
 }
+.story-copy :is(p,blockquote,li){white-space:pre-wrap;overflow-wrap:anywhere}
 
-.story-copy :is(p, blockquote, li) {
-  white-space: pre-wrap;
-  overflow-wrap: anywhere
+/* Keep content inside the navigation edges while backgrounds fill the window. */
+:root{--tc-inset:1rem}
+@media(min-width:640px){:root{--tc-inset:2rem}}
+@media(min-width:768px){:root{--tc-inset:6%}}
+@media(min-width:1024px){:root{--tc-inset:8%}}
+.tc-frame{width:min(75.625rem,calc(100% - 2 * var(--tc-inset)));padding-inline:0}
+.tc-statement{padding-inline:0}
+.tc-fit{padding-inline:max(var(--tc-inset),calc((100% - 75.625rem)/2))}
+@media(min-width:1427px){
+ .tc-door>img{mask-image:linear-gradient(to right,transparent,black 7%,black 93%,transparent)}
 }
+html{scroll-padding-top:7rem}
+/* The desktop reading area fades only on sides with more content. */
+.tc-reader{scrollbar-width:none}
+.tc-reader::-webkit-scrollbar{display:none}
+@media(min-width:1024px){
+ .tc-reader{
+  mask-image:linear-gradient(to bottom,transparent,#000 var(--fade-top,0px),#000 calc(100% - var(--fade-bottom,0px)),transparent);
+ }
+}
+body .tc-footer .frame,main .sc-page,main .story-shell{
+ width:min(75.625rem,calc(100% - 2 * var(--tc-inset)));
+ max-width:none;
+ padding-inline:0;
+ margin-inline:auto;
+}
+main .story-shell .story-frame,main .sc-page>section{width:100%}
+main .sc-page>.sc-benefits{padding-inline:0}
+main .story-related .tc-frame{width:100%}
 
-@media(min-width:1800px) {
-
-  main>section>div.mx-auto.max-w-\[1440px\],
-  .tc-footer .frame,
-  .sc-page {
-    max-width: min(82vw, 1680px)
-  }
+@keyframes tc-chevron-pulse {
+  0%,65%,100% { translate:0 0 }
+  30% { translate:0 6px }
+}
+@media (prefers-reduced-motion:no-preference){
+  .tc-chevron { animation:tc-chevron-pulse 2.3s ease-in-out infinite }
+  .tc-chevron svg { animation:tc-chevron-pulse 2.3s ease-in-out -.16s infinite }
+  [data-drift]:nth-child(even),#home > [aria-hidden=true]:first-child > :nth-child(even){animation-delay:-3s;animation-duration:8s}
+  [data-drift]:nth-child(3n){animation-delay:-1.5s;animation-duration:6s}
 }

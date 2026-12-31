@@ -1,6 +1,7 @@
 
 import TextSlot from "@/components/ui/TextSlot";
-import Link from "next/link";
+import DetailLink from "@/components/ui/DetailLink";
+import {published} from "@/lib/sections";
 import type { Service } from "@/lib/api";
 import MediaImage from "@/components/ui/MediaImage";
 export const themes = {
@@ -10,9 +11,12 @@ export const themes = {
     light: "bg-neutral-100 text-black",
 };
 function Highlights({ service }: { service: Service }) {
+    const stats=service.highlight_stats ?? [];
+    const legacy=stats[0]?.metric && /^lead generation$/i.test(stats[0]?.label?.trim()||"") && !stats[1]?.metric;
+    const cards=legacy ? [{...stats[0],label:"High Conversion"},{metric:stats[0].label,label:stats[1]?.label || "High Conversion",theme:"dark" as const,icon_type:"bar-levels"}] : stats;
     return (
         <div className="grid grid-cols-2 gap-4">
-            {service.highlight_stats
+            {cards
                 ?.filter((stat) => stat.metric || stat.label)
                 .map((stat, i) => (
                     <div
@@ -27,7 +31,7 @@ function Highlights({ service }: { service: Service }) {
                         <svg
                             aria-label={stat.icon_type}
                             className={stat.icon_type==="bar-levels"?"mt-auto h-20 w-full pt-4 opacity-30":"ml-auto mt-auto size-16 pt-4"}
-                            viewBox="0 0 40 40"
+                            viewBox={stat.icon_type==="bar-levels"?"0 10 40 30":"0 0 40 40"} preserveAspectRatio="none"
                             fill="none"
                             stroke="currentColor"
                             strokeWidth="3"
@@ -41,15 +45,15 @@ function Highlights({ service }: { service: Service }) {
 }
 export function ServiceList({ items }: { items: Service[] }) {
     return (
-        <section id="service-list" className="scroll-mt-24 bg-white px-6">
-            <div className="mx-auto max-w-[1216px] divide-y divide-black/10">
+        <section id="service-list" className="scroll-mt-24 bg-white">
+            <div className="mx-auto tc-frame divide-y divide-black/10">
                 {!items.length && (
                     <p className="py-10 text-center"><TextSlot slot="services.ServiceList.p.1" fallback={"No active services yet."} /></p>
                 )}
                 {items.map((s, i) => (
                     <article
                         key={s.uuid} id={"service-"+s.slug}
-                        className="grid scroll-mt-28 items-center gap-10 py-12 md:grid-cols-2 lg:gap-[12%] lg:py-24 lg:first:pt-12"
+                        className="grid scroll-mt-28 items-center gap-10 py-12 md:grid-cols-2 lg:gap-[12%] lg:py-14 lg:first:pt-12"
                     >
                         <div className={i % 2 ? "md:order-last" : ""}>
                             <span className="font-mono text-4xl font-semibold text-[#1aafaf]">
@@ -59,7 +63,7 @@ export function ServiceList({ items }: { items: Service[] }) {
                                 {s.title}
                             </h2>
                             <p className="whitespace-pre-line leading-relaxed text-neutral-700">
-                                {s.description || s.summary}
+                                {s.summary || s.description}
                             </p>
                             {!!s.sub_services?.length && (
                                 <ul className="mt-5 divide-y divide-black/10">
@@ -78,12 +82,12 @@ export function ServiceList({ items }: { items: Service[] }) {
                                         ))}
                                 </ul>
                             )}
-                            <Link
+                            <DetailLink title={s.title} available={published(s).length>0}
                                 className="mt-6 inline-flex items-center gap-2"
                                 href={"/services/" + s.slug}
                             >
                                 <span className="rounded-full bg-black px-5 py-3 text-white shadow-[inset_0_0_9px_#ffffff66]"><TextSlot slot="services.ServiceList.span.2" fallback={"View Details"} /></span><span aria-hidden className="grid size-12 place-items-center rounded-full bg-[#1aafaf] text-3xl text-white">↗</span>
-                            </Link>
+                            </DetailLink>
                         </div>
                         <div className="grid gap-5 lg:max-w-[496px] w-full justify-self-center">
                             <MediaImage

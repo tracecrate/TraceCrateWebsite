@@ -34,9 +34,9 @@ export default function Hero() {
         px-7 pb-16 pt-32
         text-left
         sm:px-10
-        md:px-16 md:pb-28 md:pt-36
+        md:px-16 md:pb-28 md:pt-32
         md:text-center
-        // lg:px-20 lg:pt-[clamp(180px,17vw,245px)] lg:min-h-[min(60.28vw,868px)]
+        lg:px-20 lg:pt-[clamp(140px,8vw,160px)] lg:pb-[clamp(44px,4vw,64px)]
       "
     >
       {/* Decorative Shapes */}
@@ -104,7 +104,7 @@ export default function Hero() {
         {/* Small Heading */}
         <p
           className="
-            max-w-[80px]
+            max-w-[160px]
             text-[13px] font-medium
             leading-[1.25] text-[#1BB9B8]
             md:mx-auto md:max-w-none
@@ -170,7 +170,7 @@ export default function Hero() {
 
           {/* Mobile Decorative Line */}
           <div
-            aria-hidden="true"
+            aria-hidden="true" data-drift=""
             className="
               absolute right-[5%] top-5
               h-6 w-[2px] -rotate-[30deg]
@@ -181,7 +181,7 @@ export default function Hero() {
 
         {/* Mobile Decorative Square */}
         <div
-          aria-hidden="true"
+          aria-hidden="true" data-drift=""
           className="
             mt-8 h-3.5 w-3.5
             rounded-[5px] border-2

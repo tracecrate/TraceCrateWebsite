@@ -38,7 +38,7 @@ export function ServicesIntro({ items }: { items: Service[] }) {
             <div
                 className="
           relative mx-auto
-          max-w-[1440px]
+          tc-frame
           px-6 text-center
           md:px-16
           lg:px-24
@@ -135,11 +135,11 @@ export function ServicesIntro({ items }: { items: Service[] }) {
                   ${index % 5 ? "md:border-l md:border-black/15" : "md:border-l-0"}`}
                             >
                                 <span className="mb-2 flex text-black size-12 shrink-0 items-center justify-start motion-safe:transition-transform motion-safe:group-hover:-translate-y-1">
-                                    {!service.icon && service.src ? (
+                                    {service.src ? (
                                         <MediaImage
                                             width={48}
                                             height={48}
-                                            className="size-12 object-contain"
+                                            className="size-12 object-contain brightness-0"
                                             src={service.src}
                                             alt={service.imageAlt ?? ""}
                                             title={service.imageTitle}

@@ -15,7 +15,7 @@ export default function BlogHero() {
             <div
                 className="
           relative mx-auto
-          w-full max-w-[1440px]
+          w-full tc-frame
 
           px-[8.5%]
           pt-[95px]

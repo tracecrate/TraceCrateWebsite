@@ -1,3 +1,4 @@
+import {published} from "@/lib/sections";
 import type { MetadataRoute } from "next";
 import { getBlogs, getServices } from "@/lib/api";
 import { SITE_URL } from "@/lib/seo";
@@ -17,7 +18,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/terms-of-service",
     "/privacy-policy",
   ];
-  const services = (await getServices(false)).map((s) => "/services/" + s.slug);
+  const services = (await getServices(false)).filter(s=>published(s).length).map((s) => "/services/" + s.slug);
   const blogs = (await getBlogs()).map((b) => ({
     url: `${SITE_URL}/blog/${b.slug || b.uuid}`,
     lastModified: b.updated_at || b.published_at || b.created_at,

@@ -22,14 +22,14 @@ export default function Clientele() {
     <section className="relative w-full overflow-hidden bg-[#F4F4F4] text-black">
       <div
         className="
-          mx-auto w-full max-w-[1440px]
+          mx-auto w-full tc-frame
           px-[7.5%] pb-[35px] pt-[55px]
 
           md:px-[7%]
-          md:pb-[80px] md:pt-[90px]
+          md:pb-10 md:pt-14
 
           xl:px-[116px]
-          xl:pb-[90px] xl:pt-[115px]
+          xl:pb-12 xl:pt-16
         "
       >
         {/* MAIN CONTENT */}

@@ -84,7 +84,7 @@ export type Blog = {
   related_blogs?: Blog[];
   featured_spotlight?: Blog;
   share?: { channels: { label: string; share_url: string }[] };
-  seo?: { meta_title: string; meta_description: string; og_image_alt?: string; og_image_title?: string; og_image_url: string };
+  seo?: { highlight?:string; link?:string; meta_title: string; meta_description: string; og_image_alt?: string; og_image_title?: string; og_image_url: string };
 };
 export type BlogPage = {
   hero_featured_post: Blog | null;
